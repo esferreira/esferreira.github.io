@@ -1566,5 +1566,107 @@ h3 { font-size: 1.12rem; font-weight: 600; letter-spacing: -.015em; }
   }
 }
 
+/* ---------- Portfólio pessoal no rodapé ---------- */
+.footer__portfolio {
+  grid-column: 1 / -1;
+  margin-top: 8px;
+  padding: 24px 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  display: grid;
+  gap: 16px;
+}
+.footer__portfolio-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 6px 20px;
+}
+.footer__portfolio-kicker {
+  font-family: var(--mono);
+  font-size: .72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  color: var(--ink-3);
+}
+.footer__portfolio-sub {
+  font-size: .83rem;
+  color: var(--ink-2);
+}
+.footer__portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.footer-proj {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  padding: 16px 18px;
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: border-color .2s, box-shadow .2s, transform .2s var(--ease);
+}
+.footer-proj:hover {
+  border-color: var(--line-2);
+  box-shadow: var(--shadow);
+  transform: translateY(-2px);
+}
+.footer-proj__top {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.footer-proj__title {
+  font-size: .95rem;
+  font-weight: 600;
+  letter-spacing: -.015em;
+  color: var(--ink);
+}
+.footer-proj__badge {
+  font-family: var(--mono);
+  font-size: .66rem;
+  font-weight: 500;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--tint);
+  color: var(--ink-2);
+  border: 1px solid var(--line);
+}
+.footer-proj__arrow {
+  margin-left: auto;
+  color: var(--ink-3);
+  transition: transform .2s var(--ease), color .2s;
+}
+.footer-proj:hover .footer-proj__arrow {
+  color: var(--ink);
+  transform: translate(2px, -2px);
+}
+.footer-proj__desc {
+  font-size: .84rem;
+  line-height: 1.5;
+  color: var(--ink-2);
+}
+.footer-proj__url {
+  margin-top: auto;
+  padding-top: 4px;
+  font-family: var(--mono);
+  font-size: .72rem;
+  color: var(--ink-3);
+}
+.footer-proj:hover .footer-proj__url {
+  color: var(--ink-2);
+}
+@media (max-width: 720px) {
+  .footer__portfolio-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 
 
