@@ -9,7 +9,7 @@
   if (reduced || !("IntersectionObserver" in window)) return;
 
   const targets = document.querySelectorAll(
-    ".hero__metrics li, .stack, .fit li, .conn-card, .sec-box, .integr, .statement, .cols, .quote, .compare-card, .sim-cockpit, .product, .flow li, .cases li, .band__grid div"
+    ".compare-card, .blackbox, .product, .cases li, .offer, .band__grid div, .covers li, .faq__list details"
   );
   targets.forEach((el) => el.classList.add("reveal"));
   const io = new IntersectionObserver((entries) => {
@@ -465,8 +465,8 @@ tables:
     submitBtn.innerHTML = `<span>Processando solicitação...</span>`;
 
     // Monta o assunto e o corpo formatado da mensagem
-    const subject = `Demonstração Rebellion + Babadoc — ${name} ${company ? `(${company})` : ""}`;
-    const emailBody = `Olá, Ecio!\n\nGostaria de agendar uma demonstração do Rebellion + Babadoc.\n\n--- DADOS DA SOLICITAÇÃO ---\nNome: ${name}\nE-mail para resposta: ${email}\nEmpresa / Time: ${company || "Não informado"}\nInteresse Principal: ${interest}\n\n--- MENSAGEM / CONTEXTO ---\n${message}\n\n---\nEnviado através do site https://esferreira.github.io/`;
+    const subject = `${interest} · Rebellion + Babadoc — ${name} ${company ? `(${company})` : ""}`;
+    const emailBody = `Olá, Ecio!\n\nGostaria de conversar sobre Rebellion + Babadoc.\n\n--- DADOS DA SOLICITAÇÃO ---\nNome: ${name}\nE-mail para resposta: ${email}\nEmpresa / Time: ${company || "Não informado"}\nInteresse Principal: ${interest}\n\n--- MENSAGEM / CONTEXTO ---\n${message}\n\n---\nEnviado através do site https://esferreira.github.io/`;
 
     // URLs de envio direto
     const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=eciosf@gmail.com&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(emailBody)}`;
@@ -596,3 +596,21 @@ tables:
 })();
 
 
+
+// Botões com data-interest pré-selecionam o interesse no formulário;
+// links vindos de livros.html (?livro=...) pré-preenchem o aviso de lançamento.
+(function () {
+  const interestEl = document.getElementById("form-interest");
+  const messageEl = document.getElementById("form-message");
+  if (!interestEl) return;
+
+  document.querySelectorAll("[data-interest]").forEach((el) => {
+    el.addEventListener("click", () => { interestEl.value = el.dataset.interest; });
+  });
+
+  const livro = new URLSearchParams(window.location.search).get("livro");
+  if (livro) {
+    interestEl.value = "Livros & Publicações (Pré-lançamento)";
+    if (messageEl) messageEl.value = `Olá, Ecio! Gostaria de ser avisado no lançamento do livro "${livro}".`;
+  }
+})();
