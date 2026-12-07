@@ -38,9 +38,8 @@
         <a href="#observacao">Por que funciona</a>
         <a href="#exemplo">Simulador</a>
         <a href="#plataformas">Plataformas</a>
+        <a href="#caixa-preta">Por dentro da IA</a>
         <a href="#comparativo">Comparativo</a>
-        <a href="#livros">Livros</a>
-      </nav>
       <a class="btn btn--dark btn--sm" href="#contato">Agendar demo</a>
     </div>
   </header>
@@ -496,6 +495,90 @@
               <li><b>Memória Operacional e Busca Full-Text</b><span>Centraliza runbooks de reprocessamento, prevenção de OOM, idempotência e histórico de incidentes versionado com busca instantânea.</span></li>
             </ul>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SEM IA vs COM IA + CAIXA-PRETA ================= -->
+    <section class="section section--dark" id="caixa-preta">
+      <div class="wrap">
+        <div class="head head--light">
+          <p class="eyebrow">Sem dependência de LLM · Transparência total na execução</p>
+          <h2>Funciona sem IA.<br /><em>Fica extraordinário com ela.</em></h2>
+          <p class="head__lead head__lead--light">Rebellion e Babadoc não são wrappers de chatbot. Mesmo sem nenhum modelo de IA ligado, o seu time já ganha o mapa técnico real e a memória governada do ambiente. Quando você ativa a camada de agentes, a IA deixa de chutar — e passa a operar com método auditável sobre essa base.</p>
+        </div>
+
+        <div class="ai-modes" aria-label="Comparativo entre operar sem IA e com IA no Rebellion e Babadoc">
+          <article class="mode-card">
+            <div class="mode-card__top">
+              <span class="mode-pill">Sem IA · Fundação determinística</span>
+              <span class="mono mode-card__meta">Zero LLM · Valor no dia 1</span>
+            </div>
+            <h3>Engenharia, observabilidade e governança prontas mesmo em ambientes sem IA</h3>
+            <ul class="mode-list">
+              <li><b>Linhagem fim a fim e impacto pré-deploy</b><span>Grafo cross-stack conectando origem, Lakehouse, Unity Catalog, medidas DAX e Power BI antes de qualquer alteração.</span></li>
+              <li><b>Monitoramento operacional anti-verde-falso</b><span>Acompanhamento de execuções, atrasos de SLA e volumetria real para agir antes de o usuário abrir chamado.</span></li>
+              <li><b>Catálogo vivo e versionado no Babadoc</b><span>43 facetas, histórico de alterações com aprovação, runbooks e exportação de Semantic Views <code>.yaml</code>.</span></li>
+              <li><b>Adoção segura e gradual</b><span>Ideal para operações reguladas que querem organizar casa, mapa e documentação primeiro — sem depender de provedor de IA.</span></li>
+            </ul>
+          </article>
+
+          <article class="mode-card mode-card--ai">
+            <div class="mode-card__top">
+              <span class="mode-pill mode-pill--ai">Com IA · Autonomia auditável</span>
+              <span class="mono mode-card__meta">Context Engineering · Human-in-the-Loop</span>
+            </div>
+            <h3>Agentes operando sobre mapa vivo + memória versionada</h3>
+            <ul class="mode-list">
+              <li><b>Investigação em segundos, não horas</b><span>O agente consulta origem vs. destino em modo read-only e isola a divergência real nos dados — sem suposições.</span></li>
+              <li><b>Leitura cruzada de código, DAX e histórico</b><span>Navega pelo grafo de linhagem, audita a regra no notebook e consulta incidentes anteriores no Babadoc.</span></li>
+              <li><b>Governança estrita e aprovação humana</b><span>Zero credencial local e zero escrita automática em ITSM: o agente entrega o dossiê e o humano decide.</span></li>
+              <li><b>Memória que se retroalimenta</b><span>Cada caso aprovado no gate de qualidade (<code>6/6</code>) é indexado no grafo e acelera o próximo atendimento.</span></li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="blackbox">
+          <div class="blackbox__head">
+            <div>
+              <p class="eyebrow eyebrow--warm">Por dentro da caixa-preta do Rebellion</p>
+              <h3>Veja o que acontece nos bastidores em 41 segundos de investigação</h3>
+            </div>
+            <span class="blackbox__badge mono">SECOND-BRAIN HUD · CASE-2026-042 · GATE 6/6</span>
+          </div>
+
+          <div class="blackbox__frame">
+            <div class="blackbox__bar" aria-hidden="true">
+              <span class="blackbox__dots"><i></i><i></i><i></i></span>
+              <span class="mono">rebellion-agent · live-trace · read-only verified</span>
+              <span class="mono blackbox__time">00:41</span>
+            </div>
+            <video
+              class="blackbox__video"
+              controls
+              playsinline
+              preload="metadata"
+              poster="assets/video/rebellion-demo-poster.jpg"
+              aria-label="Demonstração em vídeo do Rebellion investigando uma divergência de indicador em 41 segundos"
+            >
+              <source src="assets/video/rebellion-agent-demo.mp4" type="video/mp4" />
+              Seu navegador não suporta reprodução de vídeo HTML5.
+            </video>
+          </div>
+
+          <ol class="blackbox__steps" aria-label="As 6 etapas exibidas na demonstração">
+            <li><span class="mono">01</span><b>Captura</b><p>Carrega chamado, memória e skills operacionais.</p></li>
+            <li><span class="mono">02</span><b>Anexos</b><p>Extrai prints, filtros e evidências do relato.</p></li>
+            <li><span class="mono">03</span><b>Origem × Destino</b><p>Compara Silver e Gold em leitura direta no lake.</p></li>
+            <li><span class="mono">04</span><b>Grafo &amp; Regras</b><p>Audita notebook, linhagem 3D e camada BI.</p></li>
+            <li><span class="mono">05</span><b>Dossiê Humano</b><p>Redige causa raiz e resposta para validação.</p></li>
+            <li><span class="mono">06</span><b>Gate 6/6</b><p>Valida paridade e indexa o caso na memória.</p></li>
+          </ol>
+
+          <div class="blackbox__foot">
+            <p>Simulação com dados fictícios (<code>UNIT-01</code>, <code>TRK-4092</code>, <code>CASE-2026-042</code>). Sem credenciais locais e sem escrita automática em ferramentas de chamados.</p>
+            <a class="btn btn--warm btn--sm" href="#contato">Ver no meu ambiente</a>
+          </div>
         </div>
       </div>
     </section>
@@ -1026,9 +1109,8 @@
         <a href="#observacao">Por que funciona</a>
         <a href="#exemplo">Simulador</a>
         <a href="#plataformas">Plataformas</a>
+        <a href="#caixa-preta">Por dentro da IA</a>
         <a href="#comparativo">Comparativo</a>
-        <a href="#livros">Livros</a>
-        <a href="#contato">Contato</a>
       </nav>
       <div class="footer__portfolio" aria-label="Outros projetos do autor">
         <div class="footer__portfolio-head">
