@@ -1943,3 +1943,88 @@ h3 { font-size: 1.12rem; font-weight: 600; letter-spacing: -.015em; }
 
 
 
+
+/* ==========================================================
+   Landing comercial (2026-12): logos, demo, ofertas, sobre, FAQ
+   ========================================================== */
+.head + .compare-grid { margin-top: 0; }
+.section--first { padding-top: 80px; }
+.nav__links a[aria-current="page"] { color: var(--ink); font-weight: 600; }
+
+/* Faixa "Funciona sobre" no hero */
+.logos { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 22px; margin-top: 12px; max-width: 760px; }
+.logos li { font-size: .9rem; font-weight: 500; color: var(--ink-2); }
+.logos .logos__k { width: 100%; text-align: center; font-size: .78rem; font-weight: 500; color: var(--ink-3); text-transform: uppercase; letter-spacing: .08em; }
+
+/* Etapas do vídeo em linha */
+.steps-inline { display: flex; flex-wrap: wrap; gap: 8px; counter-reset: step; }
+.steps-inline li {
+  counter-increment: step; font-size: .84rem; color: #d6deea;
+  padding: 6px 12px; border-radius: 999px; border: 1px solid #222e46; background: rgba(255,255,255,.03);
+}
+.steps-inline li::before { content: counter(step, decimal-leading-zero) " "; font-family: var(--mono); color: #e9b949; font-size: .74rem; }
+
+/* Produtos: subtítulo + detalhes técnicos */
+.subhead { margin: 72px 0 8px; font-size: 1.25rem; }
+.tech { margin-top: 48px; border: 1px solid var(--line); border-radius: var(--r); background: var(--surface); }
+.tech summary { cursor: pointer; padding: 18px 22px; font-weight: 600; font-size: .95rem; list-style-position: inside; }
+.tech__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px 28px; padding: 4px 22px 24px; }
+.tech__grid li { display: grid; gap: 4px; }
+.tech__grid b { font-size: .9rem; }
+.tech__grid span { font-size: .88rem; color: var(--ink-2); }
+.tech code { white-space: normal; }
+
+/* Ofertas */
+.offers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; align-items: stretch; }
+.offer {
+  position: relative; display: flex; flex-direction: column; gap: 14px;
+  padding: 32px 28px; border-radius: var(--r-lg); background: var(--bg); border: 1px solid var(--line);
+}
+.offer--featured { background: var(--surface); border-color: var(--ink); box-shadow: var(--shadow); }
+.offer__badge {
+  position: absolute; top: -12px; left: 28px; font-size: .74rem; font-weight: 600;
+  padding: 4px 10px; border-radius: 999px; background: var(--gold-soft); color: var(--gold-ink); border: 1px solid #efd99a;
+}
+.offer__type { font-family: var(--mono); font-size: .76rem; color: var(--ink-3); letter-spacing: .02em; }
+.offer h3 { font-size: 1.5rem; letter-spacing: -.025em; }
+.offer__desc { color: var(--ink-2); font-size: .97rem; }
+.offer__list { display: grid; gap: 8px; margin-bottom: 8px; }
+.offer__list li { position: relative; padding-left: 22px; font-size: .93rem; }
+.offer__list li::before {
+  content: ""; position: absolute; left: 2px; top: 6px; width: 5px; height: 10px;
+  border: solid var(--ok); border-width: 0 1.8px 1.8px 0; transform: rotate(45deg);
+}
+.offer .btn { margin-top: auto; justify-content: center; }
+
+/* Sobre */
+.about { display: grid; grid-template-columns: 1fr 1.1fr; gap: 64px; align-items: center; }
+.about__copy { display: grid; gap: 16px; }
+.about__copy p:not(.eyebrow) { color: var(--ink-2); font-size: 1.08rem; max-width: 46ch; }
+.about__link { font-weight: 600; text-underline-offset: 4px; }
+.covers { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.covers a { display: block; border-radius: 6px; overflow: hidden; box-shadow: var(--shadow); transition: transform .3s var(--ease); }
+.covers a:hover { transform: translateY(-4px); }
+.covers img { width: 100%; height: auto; aspect-ratio: 5 / 8; object-fit: cover; }
+
+/* FAQ */
+.faq { display: grid; grid-template-columns: 1fr 1.6fr; gap: 48px; align-items: start; }
+.faq .head { margin-bottom: 0; }
+.faq__list { border-top: 1px solid var(--line); }
+.faq__list details { border-bottom: 1px solid var(--line); }
+.faq__list summary {
+  cursor: pointer; list-style: none; padding: 20px 36px 20px 0; position: relative;
+  font-size: 1.05rem; font-weight: 500; letter-spacing: -.01em;
+}
+.faq__list summary::-webkit-details-marker { display: none; }
+.faq__list summary::after { content: "+"; position: absolute; right: 4px; top: 16px; font-size: 1.4rem; color: var(--ink-3); transition: transform .2s; }
+.faq__list details[open] summary::after { transform: rotate(45deg); }
+.faq__list p { padding: 0 36px 22px 0; color: var(--ink-2); }
+
+@media (max-width: 1000px) {
+  .offers, .tech__grid { grid-template-columns: 1fr; }
+  .offers { gap: 28px; }
+  .about, .faq { grid-template-columns: 1fr; gap: 32px; }
+}
+@media (max-width: 560px) {
+  .covers { grid-template-columns: repeat(2, 1fr); }
+}

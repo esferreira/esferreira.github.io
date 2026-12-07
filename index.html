@@ -4,9 +4,9 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Rebellion + Babadoc</title>
-  <meta name="description" content="Linhagem, observabilidade e documentação para times de dados em Azure, Databricks e Power BI. Rebellion mapeia e monitora o ambiente; Babadoc guarda o que o time sabe sobre ele." />
-  <meta property="og:title" content="Rebellion + Babadoc — o mapa e a memória do seu ambiente de dados" />
-  <meta property="og:description" content="Para times de dados em Azure, Databricks e Power BI: linhagem, observabilidade e documentação — o contexto que a sua IA precisa para resolver chamados." />
+  <meta name="description" content="Causa raiz de dados em 90 segundos, não em 4 horas. Linhagem, alertas e documentação viva para times de dados em Azure, Databricks e Power BI." />
+  <meta property="og:title" content="Rebellion + Babadoc — causa raiz de dados em 90 segundos" />
+  <meta property="og:description" content="Do número no painel até o pipeline de origem. Diagnóstico, implantação e workshops para times de dados em Azure, Databricks e Power BI." />
   <meta property="og:image" content="https://esferreira.github.io/assets/rebellion-babadoc-logo.png" />
   <meta name="theme-color" content="#f6f8fa" />
   <link rel="icon" href="assets/rebellion-babadoc-logo.png" type="image/png" />
@@ -34,355 +34,111 @@
         <span>Rebellion <span class="brand__plus">+</span> Babadoc</span>
       </a>
       <nav class="nav__links" aria-label="Seções">
-        <a href="#stack">Stack atendida</a>
-        <a href="#observacao">Por que funciona</a>
-        <a href="#exemplo">Simulador</a>
-        <a href="#plataformas">Plataformas</a>
-        <a href="#caixa-preta">Por dentro da IA</a>
-        <a href="#comparativo">Comparativo</a>
-        <a href="#livros">Livros</a>
+        <a href="#demo">Demonstração</a>
+        <a href="#produtos">Produtos</a>
+        <a href="#contratar">Como contratar</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#faq">Dúvidas</a>
       </nav>
-      <a class="btn btn--dark btn--sm" href="#contato">Agendar demo</a>
+      <a class="btn btn--dark btn--sm" href="#contato" data-interest="Diagnóstico">Agendar diagnóstico</a>
     </div>
   </header>
 
   <main id="conteudo">
 
-    <!-- ================= HERO ================= -->
+    <!-- 1. HERO: o que é, para quem, próximo passo -->
     <section class="hero">
       <div class="wrap hero__copy">
-        <p class="kicker"><span class="kicker__dot"></span>Engenharia de Dados Assistida por IA · Azure · Databricks · Airflow · Power BI</p>
-        <h1>O <em>mapa</em> e a <em>memória</em><br />do seu ambiente de dados.</h1>
+        <p class="kicker"><span class="kicker__dot"></span>Para times de dados em Azure, Databricks e Power BI</p>
+        <h1>Causa raiz de dados em <em>90&nbsp;segundos</em>, não em 4&nbsp;horas.</h1>
         <p class="hero__lead">
-          O Rebellion mapeia a linhagem viva e audita pipelines e tabelas. O Babadoc extrai regras de BI e preserva
-          o conhecimento do time. Juntos, executam 95% da investigação pesada e da documentação para que o engenheiro
-          assuma o papel que importa: <strong>fazer o julgamento e tomar a decisão</strong>.
+          O Rebellion segue o número do painel até o pipeline de origem. O Babadoc guarda as regras que só o seu time conhece.
+          A IA investiga — <strong>o engenheiro decide</strong>.
         </p>
         <div class="hero__cta">
-          <a class="btn btn--dark" href="#exemplo">Testar simulador ao vivo</a>
-          <a class="btn btn--line" href="#plataformas">Explorar plataformas <span aria-hidden="true">→</span></a>
+          <a class="btn btn--dark" href="#contato" data-interest="Diagnóstico">Agendar diagnóstico</a>
+          <a class="btn btn--line" href="#demo">Ver demonstração (41s) <span aria-hidden="true">→</span></a>
         </div>
-        <p class="hero__fit">Seu ambiente roda em Databricks, Data Factory, Synapse ou Airflow e entrega em Power BI ou Analysis Services? <a href="#stack">Veja a stack atendida</a>.</p>
-      </div>
-
-      <!-- Métricas de impacto -->
-      <div class="wrap">
-        <ul class="hero__metrics" aria-label="Principais diferenciais da arquitetura">
-          <li>
-            <strong>4h → 90s</strong>
-            <span>Diagnóstico de causa raiz comprovado com dados reais</span>
-          </li>
-          <li>
-            <strong>Ponta a Ponta</strong>
-            <span>Linhagem ativa do pipeline e tabela Delta até a medida DAX</span>
-          </li>
-          <li>
-            <strong>43 Facetas + YAML</strong>
-            <span>Engenharia reversa de modelos de BI gerando documentação e Semantic Views</span>
-          </li>
-          <li>
-            <strong>100% Read-Only</strong>
-            <span>Coleta não-invasiva de metadados sem copiar dados de negócio</span>
-          </li>
+        <ul class="logos" aria-label="Funciona sobre">
+          <li class="logos__k">Funciona sobre</li>
+          <li>Databricks</li><li>Data Factory</li><li>Synapse</li><li>Airflow</li>
+          <li>Power BI</li><li>Analysis Services</li><li>ServiceNow</li><li>GitHub · Azure DevOps</li>
         </ul>
-      </div>
-
-      <!-- Diagrama em camadas: quem pergunta → camada de contexto → ambiente -->
-      <div class="wrap">
-        <div class="stack" aria-label="Arquitetura: a IA consulta Rebellion e Babadoc, que leem o seu ambiente de dados">
-          <div class="stack__row">
-            <span class="stack__label">Quem pergunta</span>
-            <div class="stack__items">
-              <span class="chip">Assistente de IA da empresa</span>
-              <span class="chip">Agente de plantão</span>
-              <span class="chip">Service desk</span>
-              <span class="chip">Analistas e gestores</span>
-            </div>
-          </div>
-          <div class="stack__link" aria-hidden="true"><span></span><span></span><span></span></div>
-          <div class="stack__row stack__row--core">
-            <span class="stack__label">Camada de contexto</span>
-            <div class="stack__core">
-              <div class="tile tile--reb">
-                <div class="tile__head"><img src="assets/rebellion-logo.svg" alt="" width="28" height="28" /><b>Rebellion</b><span>o mapa</span></div>
-                <p>Linhagem até DAX · Anti-Verde-Falso · SQL-RAG pgvector · SLA</p>
-              </div>
-              <div class="tile tile--bab">
-                <div class="tile__head"><img src="assets/babadoc-logo.svg" alt="" width="28" height="28" /><b>Babadoc</b><span>a memória</span></div>
-                <p>Engenharia Reversa de BI · 43 Facetas · Semantic Views .yaml · Runbooks</p>
-              </div>
-            </div>
-          </div>
-          <div class="stack__link" aria-hidden="true"><span></span><span></span><span></span></div>
-          <div class="stack__row">
-            <span class="stack__label">Seu ambiente</span>
-            <div class="stack__items stack__items--src">
-              <span>Databricks</span><span>Unity Catalog</span><span>Data Factory</span><span>Synapse</span>
-              <span>Airflow</span><span>Power BI</span><span>Analysis Services</span><span>GitHub · Azure DevOps</span>
-              <span>SharePoint</span><span>ServiceNow</span>
-            </div>
-          </div>
-        </div>
       </div>
     </section>
 
-
-    <!-- ================= STACK ATENDIDA ================= -->
-    <section class="section section--tint" id="stack">
+    <!-- 2. PROBLEMA × SOLUÇÃO -->
+    <section class="section section--tint" id="problema">
       <div class="wrap">
         <div class="head">
-          <p class="eyebrow">Conectores Nativos</p>
-          <h2>Ecossistema integrado de ponta a ponta.</h2>
-          <p class="head__lead">Conexão nativa e não-invasiva com os principais motores de dados, orquestração e consumo analítico do mercado. Cada conector opera em modo estritamente somente leitura, preservando a governança e o controle da sua equipe de segurança.</p>
+          <p class="eyebrow">O problema</p>
+          <h2>Todo incidente de dados vira arqueologia.</h2>
         </div>
-
-        <ul class="fit" aria-label="Sinais de que serve para você">
-          <li><i aria-hidden="true"></i><span><b>Orquestração &amp; Lakehouse:</b> Pipelines em Databricks, Azure Data Factory, Synapse ou Airflow</span></li>
-          <li><i aria-hidden="true"></i><span><b>Consumo Analítico:</b> Camada semântica e relatórios em Power BI e Analysis Services</span></li>
-          <li><i aria-hidden="true"></i><span><b>Gestão &amp; Operação:</b> Versionamento em GitHub / DevOps e incidentes via ServiceNow</span></li>
-        </ul>
-
-        <!-- Grid de Conectores (Focado em Valor de Negócio, sem expor métodos internos de coleta) -->
-        <div class="conn-grid">
-          <article class="conn-card">
-            <div class="conn-card__head">
-              <b>Databricks &amp; Lakehouse</b>
-              <span class="conn-badge">Processamento</span>
-            </div>
-            <p>Mapeamento automático de dependências entre notebooks, jobs programados e tabelas Delta Lake para linhagem de dados contínua.</p>
-          </article>
-
-          <article class="conn-card">
-            <div class="conn-card__head">
-              <b>Azure Data Factory &amp; Synapse</b>
-              <span class="conn-badge">Orquestração</span>
-            </div>
-            <p>Rastreabilidade completa de pipelines, fluxos de carga e atividades, detectando atrasos e falhas em tempo real.</p>
-          </article>
-
-          <article class="conn-card">
-            <div class="conn-card__head">
-              <b>Power BI</b>
-              <span class="conn-badge">Modelos Semânticos</span>
-            </div>
-            <p>Inventário inteligente de workspaces, datasets, relatórios e fórmulas DAX, conectando cada número do dashboard à sua origem.</p>
-          </article>
-
-          <article class="conn-card">
-            <div class="conn-card__head">
-              <b>ServiceNow &amp; IT Service</b>
-              <span class="conn-badge">Operações ITIL</span>
-            </div>
-            <p>Enriquecimento automático de chamados e incidentes com diagnóstico técnico instantâneo, causa raiz e linhagem associada.</p>
-          </article>
-
-          <article class="conn-card">
-            <div class="conn-card__head">
-              <b>Apache Airflow &amp; DAGs</b>
-              <span class="conn-badge">Engenharia</span>
-            </div>
-            <p>Monitoramento centralizado de tarefas, SLAs operacionais e histórico de execuções com alertas antes do impacto no cliente.</p>
-          </article>
-
-          <article class="conn-card">
-            <div class="conn-card__head">
-              <b>Repositórios Git &amp; CI/CD</b>
-              <span class="conn-badge">Versionamento</span>
-            </div>
-            <p>Rastreabilidade de código e transformações analíticas, correlacionando alterações em repositórios com o comportamento dos pipelines.</p>
-          </article>
-        </div>
-
-        <!-- Box de Segurança e Conformidade Não-Invasiva -->
-        <div class="sec-box">
-          <div class="sec-box__icon">🔒</div>
-          <div class="sec-box__content">
-            <h3>Arquitetura Não-Invasiva &amp; Segurança Corporativa</h3>
-            <div class="sec-box__grid">
-              <div>
-                <b>Acesso 100% Read-Only</b>
-                <p>Nenhuma alteração em ambientes de produção. O motor consome exclusivamente metadados operacionais estruturais.</p>
-              </div>
-              <div>
-                <b>Metadados, não dados de negócio</b>
-                <p>Os coletores leem estrutura, código e execuções. As linhas das tabelas de negócio não são copiadas para as plataformas.</p>
-              </div>
-              <div>
-                <b>Governança &amp; IAM Corporativo</b>
-                <p>Identidade corporativa integrada via Microsoft Entra ID ou Keycloak. Credenciais e permissões sob controle total da sua TI.</p>
-              </div>
-            </div>
-            <p class="sec-box__note"><i>A matriz detalhada de requisitos de infraestrutura e conectores é compartilhada na sessão técnica de validação de arquitetura sob NDA.</i></p>
-          </div>
-        </div>
-
-        <div class="integr">
-          <div><span class="integr__k">Login</span><p>Identidade corporativa com Microsoft Entra ID ou Keycloak</p></div>
-          <div><span class="integr__k">IA</span><p>OpenAI, Anthropic, Gemini ou modelos servidos no próprio ambiente do cliente</p></div>
-          <div><span class="integr__k">Publicação</span><p>O Babadoc publica a documentação num portal Docusaurus por pull request</p></div>
-          <div><span class="integr__k">Deploy</span><p>Instalação via contêineres Docker, na nuvem ou on-premises</p></div>
-        </div>
-
-        <p class="notyet"><b>Precisa de conectores adicionais?</b> Suporte sob medida para Snowflake, BigQuery, dbt, Tableau e outras ferramentas. <a href="#contato">Converse com nossos especialistas</a>.</p>
-      </div>
-    </section>
-
-    <!-- ================= OBSERVAÇÃO ================= -->
-    <section class="section" id="observacao">
-      <div class="wrap split">
-        <p class="eyebrow">A observação</p>
-        <div>
-          <h2 class="statement">O modelo de IA virou commodity. <span class="dim">O contexto do seu ambiente, não.</span></h2>
-          <div class="cols">
-            <p>Qualquer empresa tem acesso aos mesmos modelos. O que nenhum deles sabe é de onde vem o número do
-              painel de vendas, qual job falhou às cinco da manhã ou como o time resolveu esse mesmo erro no mês passado.</p>
-            <p>Sem esse contexto, a IA chuta. Com ele, investiga. Rebellion e Babadoc transformam o ambiente de dados
-              num banco estruturado que a IA consegue consultar — e elevam o engenheiro da operação braçal para o julgamento.</p>
-          </div>
-          <!-- Citação institucional / Manifesto -->
-          <figure class="quote">
-            <blockquote>“O modelo de IA virou commodity; o contexto estruturado do seu ambiente, não. Quando a IA opera sobre linhagem ativa e documentação viva, o time deixa de fazer arqueologia manual e assume o papel de arquitetura e julgamento.”</blockquote>
-            <figcaption><b>Rebellion &amp; Babadoc</b> · Arquitetura de Dados Assistida por IA</figcaption>
-          </figure>
-        </div>
-      </div>
-
-      <!-- Comparativo Antes vs. Depois -->
-      <div class="wrap">
-        <div class="compare-grid" aria-label="Comparativo entre operação manual e operação assistida por Rebellion e Babadoc">
+        <div class="compare-grid">
           <article class="compare-card compare-card--old">
             <div class="compare-card__head">
-              <span class="compare-badge compare-badge--old">Sem contexto estruturado</span>
-              <span class="mono">Operação Braçal · ~4 horas</span>
+              <span class="compare-badge compare-badge--old">Hoje</span>
+              <span class="mono">~4 horas por chamado</span>
             </div>
-            <h3>Arqueologia no escuro a cada incidente</h3>
             <ul class="compare-list">
-              <li>Abrir 6 ferramentas desconectadas (ServiceNow, ADF, Airflow, Databricks, AAS e <code>.pbix</code> local) para descobrir onde o dado quebrou.</li>
-              <li>Armadilha do <b>“verde falso”</b>: o job marcou sucesso, mas a tabela Gold não recebeu a partição nova.</li>
-              <li>Documentação em wiki estática que nasce defasada e na qual ninguém no time confia.</li>
-              <li>IA genérica que “chuta” queries SQL por desconhecer regras de negócio, expurgos e filtros DAX.</li>
+              <li>Seis ferramentas abertas para descobrir onde o dado quebrou.</li>
+              <li>Job verde, tabela vazia: o <b>“verde falso”</b> só aparece quando a diretoria reclama.</li>
+              <li>Documentação que nasce desatualizada — e IA que chuta SQL.</li>
             </ul>
           </article>
-
           <article class="compare-card compare-card--new">
             <div class="compare-card__head">
               <span class="compare-badge compare-badge--new">Com Rebellion + Babadoc</span>
-              <span class="mono">Julgamento Humano · ~90 segundos</span>
+              <span class="mono">~90 segundos</span>
             </div>
-            <h3>Evidência pronta para a decisão do engenheiro</h3>
             <ul class="compare-list">
-              <li>Linhagem rastreia da medida DAX até o notebook PySpark e a tabela upstream em 1 clique.</li>
-              <li>Auditoria Origem vs. Destino com <b>Delta Time Travel</b> (<code>TIMESTAMP AS OF</code>) provando exatamente onde o dado divergiu.</li>
-              <li>Engenharia reversa de modelos de BI preenchendo as 43 facetas + Semantic View <code>.yaml</code> com alerta contínuo de <i>drift</i>.</li>
-              <li><b>Human-in-the-Loop:</b> o sistema entrega evidência, causa raiz e ação; o engenheiro faz apenas o julgamento.</li>
+              <li>Do número no painel ao pipeline de origem, em um clique.</li>
+              <li>Prova de onde e quando o dado divergiu, comparando origem e destino.</li>
+              <li>Causa raiz e plano de ação prontos. O engenheiro só aprova.</li>
             </ul>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- ================= SIMULADOR AO VIVO ================= -->
-    <section class="section section--tint" id="exemplo">
+    <!-- 3. DEMONSTRAÇÃO (prova) -->
+    <section class="section section--dark" id="demo">
       <div class="wrap">
-        <div class="head">
-          <p class="eyebrow">Simulador ao vivo</p>
-          <h2>Veja o agente investigando — e o humano decidindo.</h2>
-          <p class="head__lead">Escolha um cenário real de DataOps ou Governança abaixo para simular como Rebellion e Babadoc entregam a causa raiz provada em segundos.</p>
+        <div class="head head--light">
+          <p class="eyebrow">Demonstração · dados fictícios</p>
+          <h2>Um chamado resolvido do começo ao fim.</h2>
         </div>
-
-        <div class="sim-cockpit" id="simCockpit">
-          <div class="sim-tabs" role="tablist" aria-label="Cenários de investigação">
-            <button type="button" class="sim-tab is-active" role="tab" aria-selected="true" data-scenario="sla">
-              <span class="sim-tab__k">INC0042137</span>
-              <b>🔴 “Verde Falso” &amp; Quebra de SLA</b>
-            </button>
-            <button type="button" class="sim-tab" role="tab" aria-selected="false" data-scenario="kpi">
-              <span class="sim-tab__k">INC0048912</span>
-              <b>🧮 Divergência de KPI (Origem vs. DAX)</b>
-            </button>
-            <button type="button" class="sim-tab" role="tab" aria-selected="false" data-scenario="impact">
-              <span class="sim-tab__k">CHG0019304</span>
-              <b>💥 Raio de Impacto &amp; Migração</b>
-            </button>
-            <button type="button" class="sim-tab" role="tab" aria-selected="false" data-scenario="semantic">
-              <span class="sim-tab__k">GOV0008421</span>
-              <b>📄 Engenharia Reversa BI → YAML</b>
-            </button>
+        <div class="blackbox">
+          <div class="blackbox__frame">
+            <div class="blackbox__bar" aria-hidden="true">
+              <span class="blackbox__dots"><i></i><i></i><i></i></span>
+              <span class="mono">rebellion-agent · read-only</span>
+              <span class="mono blackbox__time">00:41</span>
+            </div>
+            <video class="blackbox__video" controls playsinline preload="metadata"
+              poster="assets/video/rebellion-demo-poster.jpg"
+              aria-label="Demonstração em vídeo do Rebellion investigando uma divergência de indicador">
+              <source src="assets/video/rebellion-agent-demo.mp4" type="video/mp4" />
+              Seu navegador não suporta vídeo HTML5.
+            </video>
           </div>
-
-          <div class="example" aria-live="polite">
-            <div class="example__ticket">
-              <div class="sim__ticket-top">
-                <span class="mono" id="simMeta">INC0042137 · Prioridade Alta · 07:48</span>
-                <div class="sim__badges">
-                  <span class="sim__sev sim__sev--hot" id="simSeverity">Verde Falso Detectado</span>
-                  <span class="sim__time" id="simTime">Diagnóstico em 84s</span>
-                </div>
-              </div>
-              <p id="simTitle">“O Painel de Vendas Diárias mostra status verde no job, mas está com o dado de ontem. A reunião da diretoria é às 9h.”</p>
-              <div class="sim__lineage" id="simLineage" aria-label="Nós percorridos na linhagem">
-                <span class="sim__node is-hot">pl_ingestao_erp (timeout 05:12)</span>
-                <span class="sim__arrow" aria-hidden="true">→</span>
-                <span class="sim__node is-warn">dbx_pedidos_diario (0 linhas novas)</span>
-                <span class="sim__arrow" aria-hidden="true">→</span>
-                <span class="sim__node">gold.fato_pedidos</span>
-                <span class="sim__arrow" aria-hidden="true">→</span>
-                <span class="sim__node is-warn">PBI Vendas Diárias (D-1)</span>
-              </div>
-            </div>
-
-            <div class="table" role="table" aria-label="Evidências coletadas para o julgamento humano">
-              <div class="table__row table__row--head" role="row">
-                <span role="columnheader">Etapa da investigação</span>
-                <span role="columnheader">Fonte de contexto</span>
-                <span role="columnheader">Evidência comprovada</span>
-              </div>
-              <div id="simTableBody">
-                <div class="table__row" role="row">
-                  <span role="cell"><b>1. Linhagem até a medida DAX</b></span>
-                  <span role="cell"><span class="src src--reb">Rebellion · linhagem</span></span>
-                  <span role="cell"><code>[Vol. Faturado]</code> ← <code>gold.fato_pedidos</code> ← job <code>dbx_pedidos_diario</code> ← pipeline <code>pl_ingestao_erp</code>.</span>
-                </div>
-                <div class="table__row" role="row">
-                  <span role="cell"><b>2. Detecção de “Verde Falso”</b></span>
-                  <span role="cell"><span class="src src--reb">Rebellion · auditoria SLA</span></span>
-                  <span role="cell"><code>pl_ingestao_erp</code> falhou por timeout às 05:12; o job Databricks rodou <code>MERGE</code> vazio (<code>SUCCEEDED</code> com <code>0 rows</code> inseridas) e o Power BI atualizou com dado D-1.</span>
-                </div>
-                <div class="table__row" role="row">
-                  <span role="cell"><b>3. Runbook e regra de contingência</b></span>
-                  <span role="cell"><span class="src src--bab">Babadoc · faceta #28</span></span>
-                  <span role="cell">“Conflito com janela de backup do ERP (05:00–05:25): reprocessar <code>pl_ingestao_erp</code> com <code>dt_ref = D0</code>, validar <code>COUNT(*)</code> na Gold e disparar refresh do dataset.”</span>
-                </div>
-              </div>
-            </div>
-
-            <div class="sim__hil" id="simHilBar">
-              <div class="sim__hil-copy">
-                <span class="sim__hil-tag">Human-in-the-Loop · Julgamento Humano</span>
-                <p id="simHilSummary">Causa raiz provada e plano idempotente pronto. Deseja autorizar o reprocessamento controlado da cadeia?</p>
-                <div class="timeline" id="simTimeline" aria-label="Plano de ação sugerido">
-                  <span class="tl"><i></i>Reprocessar pl_ingestao_erp (D0)</span>
-                  <span class="tl"><i></i>Executar dbx_pedidos_diario</span>
-                  <span class="tl"><i></i>Refresh dataset Power BI</span>
-                  <span class="tl"><i></i>Registrar incidente no Babadoc</span>
-                </div>
-              </div>
-              <div class="sim__hil-action">
-                <button type="button" class="btn btn--approve" id="simApproveBtn">⚡ Aprovar &amp; Executar Ação</button>
-              </div>
-            </div>
+          <ol class="steps-inline" aria-label="Etapas mostradas no vídeo">
+            <li>Chamado</li><li>Anexos</li><li>Origem × destino</li><li>Linhagem e regras</li><li>Dossiê</li><li>Aprovação humana</li>
+          </ol>
+          <div class="blackbox__foot">
+            <p>Sem credenciais locais e sem escrita automática em ferramentas de chamados.</p>
+            <a class="btn btn--warm btn--sm" href="#contato" data-interest="Diagnóstico">Quero ver no meu ambiente</a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ================= PLATAFORMAS ================= -->
-    <section class="section" id="plataformas">
+    <!-- 4. PRODUTOS -->
+    <section class="section" id="produtos">
       <div class="wrap">
         <div class="head">
-          <p class="eyebrow">As plataformas</p>
-          <h2>Duas plataformas independentes. Um único cérebro operacional.</h2>
-          <p class="head__lead">Cada sistema resolve uma dor crítica de forma autônoma — e quando conectados, eliminam o abismo entre infraestrutura, código e regra de negócio.</p>
+          <p class="eyebrow">Os produtos</p>
+          <h2>O mapa e a memória do seu ambiente de dados.</h2>
         </div>
 
         <div class="products">
@@ -391,66 +147,13 @@
               <img src="assets/rebellion-logo.svg" alt="" width="40" height="40" />
               <div>
                 <h3>Rebellion</h3>
-                <p>Linhagem viva, observabilidade &amp; DataOps</p>
+                <p>O mapa: linhagem e alertas</p>
               </div>
             </div>
-            <figure class="shot reb-explorer" aria-label="Explorador interativo de linhagem do Rebellion">
-              <div class="reb-explorer__hint">
-                <span class="mono">Clique em qualquer nó do grafo para inspecionar</span>
-                <span class="reb-explorer__pill">Read-Only · Tempo Real</span>
-              </div>
-              <svg viewBox="0 0 540 220" role="img" aria-label="Grafo interativo de linhagem com 6 camadas do pipeline até o Power BI">
-                <g class="edges">
-                  <path d="M126 52 C146 52 146 110 166 110"/>
-                  <path d="M126 168 C146 168 146 110 166 110"/>
-                  <path d="M276 110 L306 110"/>
-                  <path d="M406 110 C422 110 422 58 434 58"/>
-                  <path d="M406 110 C422 110 422 162 434 162"/>
-                  <path class="edge--hot" d="M126 52 C146 52 146 110 166 110"/>
-                </g>
-                <g class="node node--adf" data-node="adf" role="button" tabindex="0" aria-label="Inspecionar pipeline ADF pl_ingestao_erp">
-                  <rect x="14" y="34" width="112" height="36" rx="8"/>
-                  <text x="70" y="56">pl_ingestao_erp</text>
-                  <circle class="fail" cx="18" cy="38" r="5"/>
-                </g>
-                <g class="node node--air" data-node="airflow" role="button" tabindex="0" aria-label="Inspecionar DAG Airflow dag_pedidos_sap">
-                  <rect x="14" y="150" width="112" height="36" rx="8"/>
-                  <text x="70" y="172">dag_pedidos_sap</text>
-                </g>
-                <g class="node node--dbx" data-node="silver" role="button" tabindex="0" aria-label="Inspecionar tabela Silver pedidos_limpos">
-                  <rect x="166" y="92" width="110" height="36" rx="8"/>
-                  <text x="221" y="114">silver.pedidos</text>
-                </g>
-                <g class="node node--dbx is-active" data-node="gold" role="button" tabindex="0" aria-label="Inspecionar tabela Gold fato_pedidos">
-                  <rect x="306" y="92" width="100" height="36" rx="8"/>
-                  <text x="356" y="114">fato_pedidos</text>
-                </g>
-                <g class="node node--aas" data-node="aas" role="button" tabindex="0" aria-label="Inspecionar cubo AAS Vendas Corporativas">
-                  <rect x="434" y="40" width="94" height="36" rx="8"/>
-                  <text x="481" y="62">Cubo AAS</text>
-                </g>
-                <g class="node node--pbi" data-node="pbi" role="button" tabindex="0" aria-label="Inspecionar medida DAX no Power BI">
-                  <rect x="434" y="144" width="94" height="36" rx="8"/>
-                  <text x="481" y="166">DAX Vendas</text>
-                </g>
-              </svg>
-              <div class="reb-detail" id="rebNodeDetail" aria-live="polite">
-                <div class="reb-detail__top">
-                  <b id="rebDetailTitle">gold.fato_pedidos</b>
-                  <span class="reb-status reb-status--warn" id="rebDetailStatus">Alerta · Verde Falso</span>
-                </div>
-                <p id="rebDetailDesc">Tabela Delta no Unity Catalog. Último job marcou sucesso, porém a partição D0 chegou com 0 registros novos devido ao timeout upstream.</p>
-                <div class="reb-detail__meta">
-                  <span id="rebDetailMeta1">SLA: 06:30 BRT · Tier 1</span>
-                  <span id="rebDetailMeta2">Babadoc: 100% aderente</span>
-                </div>
-              </div>
-            </figure>
             <ul class="caps">
-              <li><b>Linhagem Fim a Ponta (até o DAX)</b><span>Mapeia automaticamente do pipeline ADF/Airflow e tabela Delta no Unity Catalog até o cubo AAS e a medida DAX no relatório.</span></li>
-              <li><b>Detector de “Verde Falso” e Monitor de SLAs</b><span>Cruza status de execução com volume real de linhas, Delta Time Travel (<code>TIMESTAMP AS OF</code>) e atraso de entrega por Tier.</span></li>
-              <li><b>Catálogo Semântico Vetorial (SQL-RAG)</b><span>Indexa schemas, queries validadas e relacionamentos em PostgreSQL com <code>pgvector</code> (HNSW) e embeddings locais ONNX para busca exata pela IA.</span></li>
-              <li><b>Conformidade e Drift Documental + Migrações</b><span>Compara o ambiente vivo com o Babadoc, aponta desvios de schema/DAX e rastreia descomissionamentos entre legado e Lakehouse.</span></li>
+              <li><b>Linhagem de ponta a ponta</b><span>Do pipeline no Data Factory, Airflow ou Databricks até a medida DAX no Power BI.</span></li>
+              <li><b>Alerta de “verde falso”</b><span>Job com sucesso, mas sem dado novo — detectado antes do usuário abrir chamado.</span></li>
+              <li><b>Impacto antes de mudar</b><span>Quem é afetado se este pipeline parar ou for migrado.</span></li>
             </ul>
           </article>
 
@@ -459,595 +162,159 @@
               <img src="assets/babadoc-logo.svg" alt="" width="40" height="40" />
               <div>
                 <h3>Babadoc</h3>
-                <p>Catálogo de produtos de dados &amp; Semantic Views</p>
+                <p>A memória: documentação viva</p>
               </div>
             </div>
-            <figure class="shot shot--doc bab-explorer" aria-label="Explorador interativo de artefato e Semantic View do Babadoc">
-              <div class="doc">
-                <div class="doc__row">
-                  <span class="pill">Semantic Model</span>
-                  <span class="pill pill--ok">Publicado</span>
-                  <span class="doc__score">Maturidade <b>100% (43/43)</b></span>
-                </div>
-                <div class="doc__bar"><span style="width:100%"></span></div>
-                <div class="bab-tabs" role="tablist" aria-label="Dimensões do roteiro Babadoc">
-                  <button type="button" class="bab-tab is-active" role="tab" aria-selected="true" data-tab="business">Negócio (16/16)</button>
-                  <button type="button" class="bab-tab" role="tab" aria-selected="false" data-tab="technical">Engenharia (22/22)</button>
-                  <button type="button" class="bab-tab" role="tab" aria-selected="false" data-tab="delivery">Power BI &amp; DAX (5/5)</button>
-                  <button type="button" class="bab-tab" role="tab" aria-selected="false" data-tab="yaml">Semantic View (.yaml)</button>
-                </div>
-                <div class="bab-panel" id="babTabContent" aria-live="polite">
-                  <div class="doc__q">
-                    <span class="doc__k">Faceta #07 · Regras de Negócio</span>
-                    <p>Como o Volume Faturado Líquido é calculado?</p>
-                    <span>Considera pedidos com status <code>FATURADO</code>, deduz devoluções D-0 e aplica o filtro de expurgo <code>motivo_cancel IS NULL</code>.</span>
-                  </div>
-                  <div class="doc__q">
-                    <span class="doc__k">Faceta #08 · Filtros &amp; Exceções</span>
-                    <p>Quais registros são excluídos automaticamente?</p>
-                    <span>Bonificações internas (CFOP 5910) e transferências entre CDs são removidas na camada Silver antes da agregação.</span>
-                  </div>
-                </div>
-              </div>
-            </figure>
             <ul class="caps">
-              <li><b>Engenharia Reversa Nativa de Modelos de BI</b><span>Extrai automaticamente tabelas, medidas DAX, Power Query (M), conexões AAS/Live Connection e páginas dos relatórios sem copiar dados de negócio.</span></li>
-              <li><b>Roteiro Oficial de 43 Facetas + Score</b><span>Cobertura auditada em Negócio (16), Engenharia/Contingência (22) e Entrega BI (5), medindo maturidade real por área.</span></li>
-              <li><b>Gerador de Semantic Views (<code>.yaml</code>)</b><span>Converte regras de negócio e DAX em especificações semânticas SQL padronizadas, prontas para Text-to-SQL e agentes analíticos.</span></li>
-              <li><b>Memória Operacional e Busca Full-Text</b><span>Centraliza runbooks de reprocessamento, prevenção de OOM, idempotência e histórico de incidentes versionado com busca instantânea.</span></li>
+              <li><b>Documentação gerada do próprio BI</b><span>Tabelas, medidas e regras extraídas automaticamente dos modelos.</span></li>
+              <li><b>Regras e runbooks com dono</b><span>Versionados, aprovados e fáceis de achar no próximo incidente.</span></li>
+              <li><b>Aviso de desvio</b><span>Alerta quando a documentação deixa de bater com a produção.</span></li>
             </ul>
+          </article>
+        </div>
+
+        <h3 class="subhead">Pergunte em português, como a um colega:</h3>
+        <ul class="cases">
+          <li><p class="cases__q">“Se o pipeline de clientes parar hoje, quem é afetado?”</p><p class="cases__a">Tabelas, relatórios e responsáveis a jusante, com o SLA de cada um.</p><span class="cases__t">Impacto</span></li>
+          <li><p class="cases__q">“Como é calculado o KPI de cobertura de estoque?”</p><p class="cases__a">A medida DAX, as tabelas de origem e a regra documentada pelo dono.</p><span class="cases__t">Regra de negócio</span></li>
+          <li><p class="cases__q">“Esse job falha toda segunda. Por quê?”</p><p class="cases__a">Cruza recorrência, dependências e mudanças de código, e sugere um plano.</p><span class="cases__t">Causa raiz</span></li>
+        </ul>
+
+        <details class="tech">
+          <summary>Detalhes técnicos para engenheiros</summary>
+          <ul class="tech__grid">
+            <li><b>Coleta</b><span>Metadados, código e histórico de execução de Databricks/Unity Catalog, Data Factory, Synapse, Airflow, Power BI, Analysis Services, Git e ServiceNow.</span></li>
+            <li><b>Diagnóstico</b><span>Comparação origem × destino com Delta Time Travel (<code>TIMESTAMP AS OF</code>) e volumetria real por execução.</span></li>
+            <li><b>Busca para IA</b><span>Catálogo semântico em PostgreSQL + pgvector (HNSW) com embeddings locais ONNX.</span></li>
+            <li><b>Documentação</b><span>Roteiro de 43 facetas por artefato, Semantic Views <code>.yaml</code> para Text-to-SQL e portal Docusaurus publicado por pull request.</span></li>
+            <li><b>Infraestrutura</b><span>Contêineres Docker na nuvem ou on-premises. Login via Microsoft Entra ID ou Keycloak.</span></li>
+            <li><b>Modelos de IA</b><span>OpenAI, Anthropic, Gemini ou modelos servidos no seu próprio ambiente.</span></li>
+          </ul>
+        </details>
+      </div>
+    </section>
+
+    <!-- 5. COMO CONTRATAR -->
+    <section class="section section--tint" id="contratar">
+      <div class="wrap">
+        <div class="head">
+          <p class="eyebrow">Como contratar</p>
+          <h2>Três formas de começar.</h2>
+        </div>
+        <div class="offers">
+          <article class="offer offer--featured">
+            <span class="offer__badge">Recomendado para começar</span>
+            <p class="offer__type">Serviço · 2 a 4 semanas</p>
+            <h3>Diagnóstico</h3>
+            <p class="offer__desc">Mapeamos um domínio crítico do seu ambiente — um painel e tudo o que o alimenta.</p>
+            <ul class="offer__list">
+              <li>Linhagem até o DAX</li>
+              <li>Pontos de falha e “verdes falsos”</li>
+              <li>Documentação dos modelos de BI</li>
+            </ul>
+            <a class="btn btn--dark" href="#contato" data-interest="Diagnóstico">Agendar diagnóstico</a>
+          </article>
+          <article class="offer">
+            <p class="offer__type">Produto · na sua nuvem</p>
+            <h3>Implantação</h3>
+            <p class="offer__desc">Rebellion + Babadoc rodando na sua infraestrutura, com a sua stack e o seu modelo de IA.</p>
+            <ul class="offer__list">
+              <li>Instalação na nuvem ou on-premises</li>
+              <li>Conectores e login corporativo</li>
+              <li>Treinamento do time e suporte</li>
+            </ul>
+            <a class="btn btn--line" href="#contato" data-interest="Implantação">Falar sobre implantação</a>
+          </article>
+          <article class="offer">
+            <p class="offer__type">Capacitação · 1 a 2 dias</p>
+            <h3>Workshop</h3>
+            <p class="offer__desc">Engenharia de contexto, observabilidade e agentes de IA em produção, com o método dos livros.</p>
+            <ul class="offer__list">
+              <li>Para times de dados e IA</li>
+              <li>Presencial ou remoto</li>
+              <li>Exercícios na sua stack</li>
+            </ul>
+            <a class="btn btn--line" href="#contato" data-interest="Workshop">Pedir proposta</a>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- ================= SEM IA vs COM IA + CAIXA-PRETA ================= -->
-    <section class="section section--dark" id="caixa-preta">
+    <!-- 6. SEGURANÇA (uma única vez) -->
+    <section class="band">
       <div class="wrap">
         <div class="head head--light">
-          <p class="eyebrow">Sem dependência de LLM · Transparência total na execução</p>
-          <h2>Funciona sem IA.<br /><em>Fica extraordinário com ela.</em></h2>
-          <p class="head__lead head__lead--light">Rebellion e Babadoc não são wrappers de chatbot. Mesmo sem nenhum modelo de IA ligado, o seu time já ganha o mapa técnico real e a memória governada do ambiente. Quando você ativa a camada de agentes, a IA deixa de chutar — e passa a operar com método auditável sobre essa base.</p>
+          <p class="eyebrow">Segurança</p>
+          <h2>Roda na sua infraestrutura. Seus dados não saem de casa.</h2>
         </div>
-
-        <div class="ai-modes" aria-label="Comparativo entre operar sem IA e com IA no Rebellion e Babadoc">
-          <article class="mode-card">
-            <div class="mode-card__top">
-              <span class="mode-pill">Sem IA · Fundação determinística</span>
-              <span class="mono mode-card__meta">Zero LLM · Valor no dia 1</span>
-            </div>
-            <h3>Engenharia, observabilidade e governança prontas mesmo em ambientes sem IA</h3>
-            <ul class="mode-list">
-              <li><b>Linhagem fim a fim e impacto pré-deploy</b><span>Grafo cross-stack conectando origem, Lakehouse, Unity Catalog, medidas DAX e Power BI antes de qualquer alteração.</span></li>
-              <li><b>Monitoramento operacional anti-verde-falso</b><span>Acompanhamento de execuções, atrasos de SLA e volumetria real para agir antes de o usuário abrir chamado.</span></li>
-              <li><b>Catálogo vivo e versionado no Babadoc</b><span>43 facetas, histórico de alterações com aprovação, runbooks e exportação de Semantic Views <code>.yaml</code>.</span></li>
-              <li><b>Adoção segura e gradual</b><span>Ideal para operações reguladas que querem organizar casa, mapa e documentação primeiro — sem depender de provedor de IA.</span></li>
-            </ul>
-          </article>
-
-          <article class="mode-card mode-card--ai">
-            <div class="mode-card__top">
-              <span class="mode-pill mode-pill--ai">Com IA · Autonomia auditável</span>
-              <span class="mono mode-card__meta">Context Engineering · Human-in-the-Loop</span>
-            </div>
-            <h3>Agentes operando sobre mapa vivo + memória versionada</h3>
-            <ul class="mode-list">
-              <li><b>Investigação em segundos, não horas</b><span>O agente consulta origem vs. destino em modo read-only e isola a divergência real nos dados — sem suposições.</span></li>
-              <li><b>Leitura cruzada de código, DAX e histórico</b><span>Navega pelo grafo de linhagem, audita a regra no notebook e consulta incidentes anteriores no Babadoc.</span></li>
-              <li><b>Governança estrita e aprovação humana</b><span>Zero credencial local e zero escrita automática em ferramentas de chamados (ServiceNow, Jira): o agente entrega o dossiê e o humano decide.</span></li>
-              <li><b>Memória que se retroalimenta</b><span>Cada caso aprovado no gate de qualidade (<code>6/6</code>) é indexado no grafo e acelera o próximo atendimento.</span></li>
-            </ul>
-          </article>
-        </div>
-
-        <div class="blackbox">
-          <div class="blackbox__head">
-            <div>
-              <p class="eyebrow eyebrow--warm">Por dentro da caixa-preta do Rebellion</p>
-              <h3>Veja o que acontece nos bastidores em 41 segundos de investigação</h3>
-            </div>
-            <span class="blackbox__badge mono">SECOND-BRAIN HUD · CASE-2026-042 · GATE 6/6</span>
-          </div>
-
-          <div class="blackbox__frame">
-            <div class="blackbox__bar" aria-hidden="true">
-              <span class="blackbox__dots"><i></i><i></i><i></i></span>
-              <span class="mono">rebellion-agent · live-trace · read-only verified</span>
-              <span class="mono blackbox__time">00:41</span>
-            </div>
-            <video
-              class="blackbox__video"
-              controls
-              playsinline
-              preload="metadata"
-              poster="assets/video/rebellion-demo-poster.jpg"
-              aria-label="Demonstração em vídeo do Rebellion investigando uma divergência de indicador em 41 segundos"
-            >
-              <source src="assets/video/rebellion-agent-demo.mp4" type="video/mp4" />
-              Seu navegador não suporta reprodução de vídeo HTML5.
-            </video>
-          </div>
-
-          <ol class="blackbox__steps" aria-label="As 6 etapas exibidas na demonstração">
-            <li><span class="mono">01</span><b>Captura</b><p>Carrega chamado, memória e skills operacionais.</p></li>
-            <li><span class="mono">02</span><b>Anexos</b><p>Extrai prints, filtros e evidências do relato.</p></li>
-            <li><span class="mono">03</span><b>Origem × Destino</b><p>Compara Silver e Gold em leitura direta no lake.</p></li>
-            <li><span class="mono">04</span><b>Grafo &amp; Regras</b><p>Audita notebook, linhagem 3D e camada BI.</p></li>
-            <li><span class="mono">05</span><b>Dossiê Humano</b><p>Redige causa raiz e resposta para validação.</p></li>
-            <li><span class="mono">06</span><b>Gate 6/6</b><p>Valida paridade e indexa o caso na memória.</p></li>
-          </ol>
-
-          <div class="blackbox__foot">
-            <p>Simulação com dados fictícios (<code>UNIT-01</code>, <code>TRK-4092</code>, <code>CASE-2026-042</code>). Sem credenciais locais e sem escrita automática em ferramentas de chamados.</p>
-            <a class="btn btn--warm btn--sm" href="#contato">Ver no meu ambiente</a>
-          </div>
+        <div class="band__grid">
+          <div><b>Somente leitura</b><p>Nada é alterado em produção.</p></div>
+          <div><b>Só metadados</b><p>Linhas das tabelas de negócio não são copiadas.</p></div>
+          <div><b>Login corporativo</b><p>Microsoft Entra ID ou Keycloak.</p></div>
+          <div><b>Seu modelo de IA</b><p>O provedor que a empresa já aprovou — ou nenhum.</p></div>
         </div>
       </div>
     </section>
 
-    <!-- ================= COMPARATIVO DE MERCADO ================= -->
-    <section class="section section--tint" id="comparativo">
-      <div class="wrap">
-        <div class="head">
-          <p class="eyebrow">Posicionamento de Mercado · Onde cada plataforma atua</p>
-          <h2>Já temos Datadog, SageMaker ou Purview.<br />Por que Rebellion + Babadoc?</h2>
-          <p class="head__lead">Ferramentas de APM monitoram servidores; plataformas de IA treinam e servem modelos; catálogos clássicos inventariam tabelas. Nenhuma delas enxerga dentro da fórmula DAX que alimenta a diretoria nem entrega o contexto vivo para a IA resolver chamados de dados de ponta a ponta.</p>
+    <!-- 7. SOBRE / AUTORIDADE -->
+    <section class="section" id="sobre">
+      <div class="wrap about">
+        <div class="about__copy">
+          <p class="eyebrow">Quem está por trás</p>
+          <h2>Écio Soares Ferreira</h2>
+          <p>Engenheiro de dados e autor de sete livros técnicos. Rebellion e Babadoc nasceram resolvendo incidentes reais de produção — e viraram livro antes de virar produto.</p>
+          <a class="about__link" href="livros.html">Ver todos os livros <span aria-hidden="true">→</span></a>
         </div>
-
-        <!-- 4 Categorias Lado a Lado -->
-        <div class="mkt-grid" aria-label="Comparativo entre categorias de plataformas do mercado e o combo Rebellion + Babadoc">
-          <article class="mkt-card">
-            <div class="mkt-card__top">
-              <span class="mkt-card__tag">Infra &amp; APM</span>
-              <span class="mono">Datadog · Dynatrace · New Relic</span>
-            </div>
-            <h3>Observabilidade de Infraestrutura</h3>
-            <ul class="mkt-card__points">
-              <li><b>Onde brilha:</b> Saúde de servidores, clusters Kubernetes, APM, latência de rede e logs de microsserviços.</li>
-              <li><b>Onde para:</b> Mostra o container e o job em verde (<code>SUCCEEDED</code>), mas não sabe que a tabela Gold recebeu <code>0 linhas</code> nem por que um indicador no Power BI divergiu do ERP.</li>
-            </ul>
-          </article>
-
-          <article class="mkt-card">
-            <div class="mkt-card__top">
-              <span class="mkt-card__tag">ML &amp; Computação</span>
-              <span class="mono">Amazon SageMaker · Bedrock · Databricks</span>
-            </div>
-            <h3>Plataformas de IA &amp; Lakehouse</h3>
-            <ul class="mkt-card__points">
-              <li><b>Onde brilha:</b> Treinamento de modelos, pipelines Spark/Delta em escala e hospedagem/inferência segura de LLMs.</li>
-              <li><b>Onde para:</b> Entrega o motor de cálculo e de IA, mas sem o mapa até a medida DAX e sem a memória operacional documentada, qualquer modelo responde sem contexto de negócio.</li>
-            </ul>
-          </article>
-
-          <article class="mkt-card">
-            <div class="mkt-card__top">
-              <span class="mkt-card__tag">Governança Clássica</span>
-              <span class="mono">Microsoft Purview · Collibra · Monte Carlo</span>
-            </div>
-            <h3>Catálogos &amp; Qualidade Tradicionais</h3>
-            <ul class="mkt-card__points">
-              <li><b>Onde brilha:</b> Inventário passivo para auditoria LGPD, classificação de sensibilidade e anomalias isoladas de volume.</li>
-              <li><b>Onde para:</b> Exige preenchimento manual que nasce defasado, não lê fórmulas DAX + Power Query (M) até o notebook e não gera prova de causa raiz para tickets em produção.</li>
-            </ul>
-          </article>
-
-          <article class="mkt-card mkt-card--combo">
-            <div class="mkt-card__top">
-              <span class="mkt-card__tag mkt-card__tag--combo">Camada Complementar</span>
-              <span class="mono">Rebellion + Babadoc</span>
-            </div>
-            <h3>Inteligência Analítica &amp; Contexto Vivo</h3>
-            <ul class="mkt-card__points">
-              <li><b>Como conecta:</b> 100% <i>read-only</i> sobre os ativos que você já paga (Databricks, SageMaker/Bedrock, ADF, Airflow, Power BI e ServiceNow) — sem copiar dados de negócio.</li>
-              <li><b>O que só ele faz:</b> Une linhagem até a medida DAX, detector de “Verde Falso” com Delta Time Travel, engenharia reversa em 43 facetas + Semantic Views <code>.yaml</code> e diagnóstico com aprovação humana.</li>
-            </ul>
-          </article>
-        </div>
-
-        <!-- Matriz Comparativa de Capacidades -->
-        <div class="comp-matrix-wrap">
-          <div class="comp-matrix__bar">
-            <b>Matriz de Cobertura Técnica</b>
-            <span class="mono">Infraestrutura × Motor de IA × Governança × Operação Analítica Fim a Ponta</span>
-          </div>
-          <div class="comp-matrix-scroll">
-            <table class="comp-matrix" aria-label="Matriz detalhada de capacidades entre Datadog, Amazon SageMaker, catálogos clássicos e Rebellion + Babadoc">
-              <thead>
-                <tr>
-                  <th scope="col">Capacidade Operacional</th>
-                  <th scope="col">APM &amp; Infra<br /><span class="th-sub">Datadog · New Relic</span></th>
-                  <th scope="col">ML &amp; Cloud IA<br /><span class="th-sub">SageMaker · Bedrock</span></th>
-                  <th scope="col">Catálogos Clássicos<br /><span class="th-sub">Purview · Collibra</span></th>
-                  <th scope="col" class="th-highlight">Rebellion + Babadoc<br /><span class="th-sub">O Mapa e a Memória</span></th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td><b>Observabilidade de CPU, Kubernetes, APM e logs de API</b></td>
-                  <td><span class="cm-badge cm-badge--ok">✓ Nativo</span></td>
-                  <td><span class="cm-badge cm-badge--mid">Parcial</span></td>
-                  <td><span class="cm-badge cm-badge--no">—</span></td>
-                  <td class="td-highlight"><span class="cm-badge cm-badge--mid">Consome via API</span></td>
-                </tr>
-                <tr>
-                  <td><b>Treinamento, endpoints ML e inferência de LLMs em escala</b></td>
-                  <td><span class="cm-badge cm-badge--no">—</span></td>
-                  <td><span class="cm-badge cm-badge--ok">✓ Nativo</span></td>
-                  <td><span class="cm-badge cm-badge--no">—</span></td>
-                  <td class="td-highlight"><span class="cm-badge cm-badge--mid">BYO-AI (usa o seu modelo)</span></td>
-                </tr>
-                <tr>
-                  <td><b>Linhagem fim a ponta do pipeline até a fórmula DAX do Power BI</b></td>
-                  <td><span class="cm-badge cm-badge--no">—</span></td>
-                  <td><span class="cm-badge cm-badge--no">—</span></td>
-                  <td><span class="cm-badge cm-badge--mid">Parcial (só tabela)</span></td>
-                  <td class="td-highlight"><span class="cm-badge cm-badge--hero">✓ Pipeline → Delta → DAX</span></td>
-                </tr>
-                <tr>
-                  <td><b>Detecção de “Verde Falso” (job OK com 0 linhas / partição D-1)</b></td>
-                  <td><span class="cm-badge cm-badge--no">—</span></td>
-                  <td><span class="cm-badge cm-badge--no">—</span></td>
-                  <td><span class="cm-badge cm-badge--mid">Parcial (atraso)</span></td>
-                  <td class="td-highlight"><span class="cm-badge cm-badge--hero">✓ Nativo + Time Travel</span></td>
-                </tr>
-                <tr>
-                  <td><b>Engenharia reversa automática de BI → 43 Facetas + <code>.yaml</code></b></td>
-                  <td><span class="cm-badge cm-badge--no">—</span></td>
-                  <td><span class="cm-badge cm-badge--no">—</span></td>
-                  <td><span class="cm-badge cm-badge--no">—</span></td>
-                  <td class="td-highlight"><span class="cm-badge cm-badge--hero">✓ Nativo (Babadoc)</span></td>
-                </tr>
-                <tr>
-                  <td><b>Auditoria contínua de <i>drift</i> (Documentação vs. Produção)</b></td>
-                  <td><span class="cm-badge cm-badge--no">—</span></td>
-                  <td><span class="cm-badge cm-badge--no">—</span></td>
-                  <td><span class="cm-badge cm-badge--no">—</span></td>
-                  <td class="td-highlight"><span class="cm-badge cm-badge--hero">✓ Determinístico por PR</span></td>
-                </tr>
-                <tr>
-                  <td><b>Diagnóstico de chamados (ServiceNow) com SQL-RAG e evidência real</b></td>
-                  <td><span class="cm-badge cm-badge--no">—</span></td>
-                  <td><span class="cm-badge cm-badge--mid">Construção manual</span></td>
-                  <td><span class="cm-badge cm-badge--no">—</span></td>
-                  <td class="td-highlight"><span class="cm-badge cm-badge--hero">✓ Causa raiz em ~90s</span></td>
-                </tr>
-                <tr>
-                  <td><b>Implantação 100% <i>Read-Only</i> sem copiar dados de negócio</b></td>
-                  <td><span class="cm-badge cm-badge--ok">✓ Agente/Logs</span></td>
-                  <td><span class="cm-badge cm-badge--mid">Depende do dado</span></td>
-                  <td><span class="cm-badge cm-badge--mid">Parcial</span></td>
-                  <td class="td-highlight"><span class="cm-badge cm-badge--hero">✓ 100% Metadados</span></td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-
-        <!-- Faixa Executiva de Impacto / ROI para Parceiros e Engenharia -->
-        <div class="roi-strip" aria-label="Impacto operacional para times e parceiros de modernização">
-          <div class="roi-strip__copy">
-            <span class="roi-strip__eyebrow">Por que integra e não compete</span>
-            <h3>O elo que faltava para seu investimento em Cloud e IA gerar retorno imediato.</h3>
-            <p>Em vez de trocar seu Datadog, SageMaker ou Databricks, o Rebellion + Babadoc pluga-se acima dos metadados para eliminar semanas de arqueologia manual e transformar cada chamado ou migração em decisão auditável.</p>
-            <div class="roi-strip__actions">
-              <a href="#contato" class="btn btn--dark btn--sm">Avaliar no seu ambiente</a>
-              <a href="#exemplo" class="btn btn--line btn--sm">Simular um chamado</a>
-            </div>
-          </div>
-
-          <div class="roi-cards">
-            <div class="roi-card">
-              <strong>4h → 90s</strong>
-              <span class="roi-card__kpi">-96% no tempo de triagem</span>
-              <p>Investigação completa de falha silenciosa ou KPI divergente já com prova origem vs. destino.</p>
-            </div>
-            <div class="roi-card">
-              <strong>3 sem → 1 dia</strong>
-              <span class="roi-card__kpi">Engenharia reversa de legado</span>
-              <p>Mapeamento de notebooks, pipelines ADF, medidas DAX e dependências antes de migrar.</p>
-            </div>
-            <div class="roi-card roi-card--wide">
-              <strong>Zero Lock-in · Zero Cópia de Dados</strong>
-              <span class="roi-card__kpi">100% Read-Only &amp; BYO-AI (Bedrock, SageMaker, OpenAI ou Databricks)</span>
-              <p>Roda via Docker dentro da sua própria nuvem usando o provedor de IA que sua equipe de segurança já aprovou.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= COMO FUNCIONA ================= -->
-    <section class="section" id="como">
-      <div class="wrap">
-        <div class="head">
-          <p class="eyebrow">Como funciona</p>
-          <h2>Contexto não vem de um prompt. Vem de um processo.</h2>
-        </div>
-        <ol class="flow">
-          <li>
-            <span class="flow__n">01</span>
-            <h3>Coletar</h3>
-            <p>Os coletores do Rebellion leem metadados, código e execuções de cada plataforma, com identidade corporativa integrada, e montam o grafo de linhagem.</p>
-            <span class="flow__tags">Rebellion</span>
-          </li>
-          <li>
-            <span class="flow__n">02</span>
-            <h3>Documentar</h3>
-            <p>O time registra no Babadoc o que só ele sabe: regras de negócio, decisões, donos e como resolver cada incidente.</p>
-            <span class="flow__tags">Babadoc</span>
-          </li>
-          <li>
-            <span class="flow__n">03</span>
-            <h3>Conectar</h3>
-            <p>A IA da empresa acessa os dois bancos por SQL e API, com uma camada semântica que descreve tabelas e relações.</p>
-            <span class="flow__tags">SQL · API</span>
-          </li>
-          <li>
-            <span class="flow__n">04</span>
-            <h3>Resolver</h3>
-            <p>A IA investiga e responde. O time registra o caso no Babadoc, e o Rebellion confere se a documentação ainda bate com o ambiente.</p>
-            <span class="flow__tags">Ciclo contínuo</span>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- ================= CASOS ================= -->
-    <section class="section section--tint" id="casos">
-      <div class="wrap">
-        <div class="head">
-          <p class="eyebrow">Casos de uso</p>
-          <h2>O que dá para pedir — em português, como para um colega.</h2>
-        </div>
-        <ul class="cases">
-          <li><p class="cases__q">“Se o pipeline de clientes parar hoje, quem é afetado?”</p><p class="cases__a">Tabelas, datasets e relatórios a jusante, com produto, tier de SLA e responsável.</p><span class="cases__t">Impacto</span></li>
-          <li><p class="cases__q">“Quantos pipelines falharam nas últimas 24 horas, por área?”</p><p class="cases__a">Consulta o histórico de execuções e responde com os números e os ofensores.</p><span class="cases__t">Operação</span></li>
-          <li><p class="cases__q">“Como é calculado o KPI de cobertura de estoque?”</p><p class="cases__a">A medida DAX, as tabelas de que depende e a regra de negócio documentada pelo dono.</p><span class="cases__t">Regra de negócio</span></li>
-          <li><p class="cases__q">“Esse job falha toda segunda. Por quê?”</p><p class="cases__a">Cruza recorrência, horários, dependências e mudanças de código, e sugere um plano.</p><span class="cases__t">Causa raiz</span></li>
-          <li><p class="cases__q">“O que está sem documentação na área de Logística?”</p><p class="cases__a">Os artefatos críticos sem dono ou sem troubleshooting, com um rascunho a partir do código.</p><span class="cases__t">Conhecimento</span></li>
-          <li><p class="cases__q">“A documentação do painel de vendas ainda bate com o modelo?”</p><p class="cases__a">Compara tabelas, dataset e medidas DAX documentados com o que existe hoje e aponta cada divergência.</p><span class="cases__t">Conformidade</span></li>
+        <ul class="covers" aria-label="Livros relacionados">
+          <li><a href="https://www.amazon.com.br/s?k=Rebellion+Inteligencia+Linhagem+Observabilidade+Ecio+Soares+Ferreira" target="_blank" rel="noopener noreferrer"><img src="assets/books/capa-rebellion-2ed.jpg" alt="Rebellion — Inteligência, Linhagem e Observabilidade (2ª Ed.)" width="640" height="1024" loading="lazy" /></a></li>
+          <li><a href="https://www.amazon.com.br/s?k=Babadoc+Documentacao+Viva+para+Dados+Ecio+Soares+Ferreira" target="_blank" rel="noopener noreferrer"><img src="assets/books/capa-babadoc-2ed.jpg" alt="Babadoc — Documentação Viva para Dados (2ª Ed.)" width="640" height="1024" loading="lazy" /></a></li>
+          <li><a href="https://www.amazon.com.br/s?k=Engenharia+de+Contexto+Ecio+Soares+Ferreira" target="_blank" rel="noopener noreferrer"><img src="assets/books/capa-engenharia-de-contexto.jpg" alt="Engenharia de Contexto" width="640" height="1024" loading="lazy" /></a></li>
+          <li><a href="https://www.amazon.com.br/s?k=LangGraph+no+Mundo+Real+Ecio+Soares+Ferreira" target="_blank" rel="noopener noreferrer"><img src="assets/books/capa-langgraph-mundo-real.jpg" alt="LangGraph no Mundo Real" width="640" height="1024" loading="lazy" /></a></li>
         </ul>
       </div>
     </section>
 
-    <!-- ================= LIVROS / VITRINE & LANÇAMENTOS ================= -->
-    <section class="section" id="livros">
-      <div class="wrap">
+    <!-- 8. FAQ (objeções) -->
+    <section class="section section--tint" id="faq">
+      <div class="wrap faq">
         <div class="head">
-          <p class="eyebrow">Livros &amp; Publicações Técnicas · Écio Soares Ferreira</p>
-          <h2>Da trincheira de produção para o papel.</h2>
-          <p class="head__lead">Nove obras técnicas — 7 títulos já publicados (incluindo as 2ª edições de <b>Rebellion</b> e <b>Babadoc</b> e os novos livros <b>Engenharia de Contexto</b> e <b>LangGraph no Mundo Real</b>) e 2 próximos lançamentos — cobrindo Observabilidade Ativa, Governança Viva, Engenharia de Contexto, Agentes em Produção, Big Data, Data Warehouse e Ciência de Dados.</p>
+          <p class="eyebrow">Dúvidas frequentes</p>
+          <h2>Antes de conversar.</h2>
         </div>
-
-        <div class="books-showcase">
-          <!-- Grande Estante Lado a Lado -->
-          <div class="books-showcase__stage">
-            <div class="books-stage__bar">
-              <span class="books-stage__title">Biblioteca Técnica · 9 Títulos</span>
-              <div class="books-stage__legend">
-                <span><i class="dot-amazon" aria-hidden="true"></i>7 Obras Publicadas</span>
-                <span><i class="dot-soon" aria-hidden="true"></i>2 Próximos Lançamentos</span>
-              </div>
-            </div>
-
-            <div class="books-showcase__shelf" role="list" aria-label="Capas dos livros lado a lado">
-              <button type="button" class="shelf-book" role="listitem" data-book-target="book-1">
-                <div class="shelf-book__frame">
-                  <img src="assets/books/capa-rebellion-2ed.jpg" alt="Capa: Rebellion — Inteligência, Linhagem e Observabilidade (2ª Edição)" width="640" height="1024" loading="lazy" />
-                </div>
-                <span class="shelf-badge shelf-badge--amazon">2ª Ed. Publicada</span>
-                <span class="shelf-book__name">Rebellion · 2ª Ed.</span>
-              </button>
-
-              <button type="button" class="shelf-book" role="listitem" data-book-target="book-2">
-                <div class="shelf-book__frame">
-                  <img src="assets/books/capa-babadoc-2ed.jpg" alt="Capa: Babadoc — Documentação Viva para Dados (2ª Edição)" width="640" height="1024" loading="lazy" />
-                </div>
-                <span class="shelf-badge shelf-badge--amazon">2ª Ed. Publicada</span>
-                <span class="shelf-book__name">Babadoc · 2ª Ed.</span>
-              </button>
-
-              <button type="button" class="shelf-book" role="listitem" data-book-target="book-3">
-                <div class="shelf-book__frame">
-                  <img src="assets/books/capa-engenharia-de-contexto.jpg" alt="Capa: Engenharia de Contexto: Como ajudar a inteligência artificial a entender antes de responder" width="640" height="1024" loading="lazy" />
-                </div>
-                <span class="shelf-badge shelf-badge--amazon">Publicado</span>
-                <span class="shelf-book__name">Engenharia de Contexto</span>
-              </button>
-
-              <button type="button" class="shelf-book" role="listitem" data-book-target="book-4">
-                <div class="shelf-book__frame">
-                  <img src="assets/books/capa-langgraph-mundo-real.jpg" alt="Capa: LangGraph no Mundo Real" width="640" height="1024" loading="lazy" />
-                </div>
-                <span class="shelf-badge shelf-badge--amazon">Publicado</span>
-                <span class="shelf-book__name">LangGraph no Mundo Real</span>
-              </button>
-
-              <button type="button" class="shelf-book" role="listitem" data-book-target="book-5">
-                <div class="shelf-book__frame">
-                  <img src="assets/books/capa-aprendendo-pyspark.jpg" alt="Capa original: Aprendendo PySpark: Passo a Passo" width="1000" height="1499" loading="lazy" />
-                </div>
-                <span class="shelf-badge shelf-badge--amazon">Na Amazon</span>
-                <span class="shelf-book__name">Aprendendo PySpark</span>
-              </button>
-
-              <button type="button" class="shelf-book" role="listitem" data-book-target="book-6">
-                <div class="shelf-book__frame">
-                  <img src="assets/books/capa-bi-datawarehouse.jpg" alt="Capa original: Business Intelligence e Data Warehouse: Guia para Iniciantes" width="1000" height="1499" loading="lazy" />
-                </div>
-                <span class="shelf-badge shelf-badge--amazon">Na Amazon</span>
-                <span class="shelf-book__name">BI e Data Warehouse</span>
-              </button>
-
-              <button type="button" class="shelf-book" role="listitem" data-book-target="book-7">
-                <div class="shelf-book__frame">
-                  <img src="assets/books/capa-destroy-coding.jpg" alt="Capa original: Destroy Coding: Como usar a Inteligência Artificial para criar, inovar e dominar o futuro do trabalho" width="1000" height="1499" loading="lazy" />
-                </div>
-                <span class="shelf-badge shelf-badge--amazon">Na Amazon</span>
-                <span class="shelf-book__name">Destroy Coding</span>
-              </button>
-
-              <button type="button" class="shelf-book" role="listitem" data-book-target="book-8">
-                <div class="shelf-book__frame">
-                  <img src="assets/books/capa-ciencia-de-dados-2ed.jpg" alt="Capa: O B-A-BA da Ciência de Dados (2ª Edição)" width="640" height="1024" loading="lazy" />
-                </div>
-                <span class="shelf-badge shelf-badge--soon">Próximo Lançamento</span>
-                <span class="shelf-book__name">B-A-BA Ciência de Dados</span>
-              </button>
-
-              <button type="button" class="shelf-book" role="listitem" data-book-target="book-9">
-                <div class="shelf-book__frame">
-                  <img src="assets/books/capa-engenheiro-ia.jpg" alt="Capa: O Guia Definitivo do Engenheiro de IA" width="640" height="1024" loading="lazy" />
-                </div>
-                <span class="shelf-badge shelf-badge--soon">Próximo Lançamento</span>
-                <span class="shelf-book__name">Engenheiro de IA</span>
-              </button>
-            </div>
-          </div>
-
-          <!-- Descrições Estruturadas Abaixo das Capas -->
-          <div class="books-showcase__details">
-            <div class="books-group">
-              <div class="books-group__head">
-                <span class="books-group__pill books-group__pill--amazon">Publicados · Disponíveis na Amazon</span>
-                <h3>Obras Já Publicadas &amp; 2ª Edições (7)</h3>
-              </div>
-
-              <div class="books-desc-grid books-desc-grid--7">
-                <article class="book-desc-card" id="book-1">
-                  <div class="book-desc-card__top">
-                    <span class="book-desc-card__kicker">Observabilidade &amp; Linhagem</span>
-                    <span class="book-desc-card__tag book-desc-card__tag--amazon">2ª Edição Publicada</span>
-                  </div>
-                  <h4>Rebellion — Inteligência, Linhagem e Observabilidade (2ª Ed.)</h4>
-                  <p>Arquitetura de visibilidade e camada semântica viva: como um time de dados parou de descobrir os próprios erros pela boca do cliente — com ou sem IA.</p>
-                  <a href="https://www.amazon.com.br/s?k=Rebellion+Inteligencia+Linhagem+Observabilidade+Ecio+Soares+Ferreira" target="_blank" rel="noopener noreferrer" class="book-desc-card__cta book-desc-card__cta--amazon">Ver na Amazon <span aria-hidden="true">↗</span></a>
-                </article>
-
-                <article class="book-desc-card" id="book-2">
-                  <div class="book-desc-card__top">
-                    <span class="book-desc-card__kicker">Governança &amp; Engenharia</span>
-                    <span class="book-desc-card__tag book-desc-card__tag--amazon">2ª Edição Publicada</span>
-                  </div>
-                  <h4>Babadoc — Documentação Viva para Dados (2ª Ed.)</h4>
-                  <p>Arquitetura e cultura de conhecimento vivo: roteiros de 43 facetas, engenharia reversa de BI, Semantic Views (.yaml) e auditoria contínua de drift.</p>
-                  <a href="https://www.amazon.com.br/s?k=Babadoc+Documentacao+Viva+para+Dados+Ecio+Soares+Ferreira" target="_blank" rel="noopener noreferrer" class="book-desc-card__cta book-desc-card__cta--amazon">Ver na Amazon <span aria-hidden="true">↗</span></a>
-                </article>
-
-                <article class="book-desc-card" id="book-3">
-                  <div class="book-desc-card__top">
-                    <span class="book-desc-card__kicker">Contexto &amp; Conhecimento Vivo</span>
-                    <span class="book-desc-card__tag book-desc-card__tag--amazon">Publicado · 1ª Ed.</span>
-                  </div>
-                  <h4>Engenharia de Contexto</h4>
-                  <p>Como ajudar a inteligência artificial a entender antes de responder: por que dar acesso a tudo não gera entendimento e como organizar mapas, linhagem e memória viva no dia a dia.</p>
-                  <a href="https://www.amazon.com.br/s?k=Engenharia+de+Contexto+Ecio+Soares+Ferreira" target="_blank" rel="noopener noreferrer" class="book-desc-card__cta book-desc-card__cta--amazon">Ver na Amazon <span aria-hidden="true">↗</span></a>
-                </article>
-
-                <article class="book-desc-card" id="book-4">
-                  <div class="book-desc-card__top">
-                    <span class="book-desc-card__kicker">Orquestração de Agentes</span>
-                    <span class="book-desc-card__tag book-desc-card__tag--amazon">Publicado · Ed. 2026</span>
-                  </div>
-                  <h4>LangGraph no Mundo Real</h4>
-                  <p>Guia prático de arquitetura: como tirar agentes de IA do Jupyter e colocá-los em produção com Python, FastAPI, checkpoints, bancos de dados, WhatsApp e portais web.</p>
-                  <div class="book-desc-card__links">
-                    <a href="https://www.amazon.com.br/s?k=LangGraph+no+Mundo+Real+Ecio+Soares+Ferreira" target="_blank" rel="noopener noreferrer" class="book-desc-card__cta book-desc-card__cta--amazon">Ver na Amazon <span aria-hidden="true">↗</span></a>
-                    <a href="https://github.com/esferreira/langgraph_ebook" target="_blank" rel="noopener noreferrer" class="book-desc-card__sublink">Código no GitHub <span aria-hidden="true">↗</span></a>
-                  </div>
-                </article>
-
-                <article class="book-desc-card" id="book-5">
-                  <div class="book-desc-card__top">
-                    <span class="book-desc-card__kicker">Big Data &amp; Apache Spark 3.5 · 424 págs.</span>
-                    <span class="book-desc-card__tag book-desc-card__tag--amazon">ISBN 979-8873673964</span>
-                  </div>
-                  <h4>Aprendendo PySpark: Passo a Passo</h4>
-                  <p>Guia prático e visual para dominar processamento distribuído com Python e Apache Spark: RDDs, DataFrames, Spark SQL, joins avançados, streaming e otimização.</p>
-                  <a href="https://www.amazon.com.br/dp/B0CRH9SJ6L" target="_blank" rel="noopener noreferrer" class="book-desc-card__cta book-desc-card__cta--amazon">Comprar na Amazon <span aria-hidden="true">↗</span></a>
-                </article>
-
-                <article class="book-desc-card" id="book-6">
-                  <div class="book-desc-card__top">
-                    <span class="book-desc-card__kicker">Analytics &amp; Modelagem · 174 págs.</span>
-                    <span class="book-desc-card__tag book-desc-card__tag--amazon">ISBN 979-8387019845</span>
-                  </div>
-                  <h4>Business Intelligence e Data Warehouse: Guia para Iniciantes</h4>
-                  <p>Fundamentos completos de Business Intelligence e arquitetura de Data Warehouse: processos de ETL, modelagem dimensional (Star Schema), OLAP e entrega analítica.</p>
-                  <a href="https://www.amazon.com.br/dp/B0C47LSGB4" target="_blank" rel="noopener noreferrer" class="book-desc-card__cta book-desc-card__cta--amazon">Comprar na Amazon <span aria-hidden="true">↗</span></a>
-                </article>
-
-                <article class="book-desc-card" id="book-7">
-                  <div class="book-desc-card__top">
-                    <span class="book-desc-card__kicker">Engenharia Assistida por IA · 2025</span>
-                    <span class="book-desc-card__tag book-desc-card__tag--amazon">ISBN 979-8290774381</span>
-                  </div>
-                  <h4>Destroy Coding: IA para Criar, Inovar e Dominar o Futuro do Trabalho</h4>
-                  <p>Método direto (Create | Command | Deploy) para usar Inteligência Artificial na prática, acelerar o desenvolvimento de software e entregar resultados reais em produção.</p>
-                  <a href="https://www.amazon.com.br/dp/B0FGNM9TX3" target="_blank" rel="noopener noreferrer" class="book-desc-card__cta book-desc-card__cta--amazon">Comprar na Amazon <span aria-hidden="true">↗</span></a>
-                </article>
-              </div>
-            </div>
-
-            <div class="books-group">
-              <div class="books-group__head">
-                <span class="books-group__pill books-group__pill--soon">Próximos Lançamentos · 2026</span>
-                <h3>Próximas Publicações (2)</h3>
-              </div>
-
-              <div class="books-desc-grid books-desc-grid--2">
-                <article class="book-desc-card" id="book-8">
-                  <div class="book-desc-card__top">
-                    <span class="book-desc-card__kicker">Estatística, Python &amp; Modelos</span>
-                    <span class="book-desc-card__tag book-desc-card__tag--soon">Próximo Lançamento · 2ª Ed.</span>
-                  </div>
-                  <h4>O B-A-BA da Ciência de Dados</h4>
-                  <p>Da intuição estatística e análise exploratória até modelos em produção: como entender dados, validar hipóteses e interpretar IA no mundo real.</p>
-                  <a href="#contato" class="book-desc-card__cta" data-book-title="O B-A-BA da Ciência de Dados (2ª Edição)">Quero ser avisado no lançamento <span aria-hidden="true">→</span></a>
-                </article>
-
-                <article class="book-desc-card" id="book-9">
-                  <div class="book-desc-card__top">
-                    <span class="book-desc-card__kicker">Sistemas de IA em Produção</span>
-                    <span class="book-desc-card__tag book-desc-card__tag--soon">Próximo Lançamento · 2026</span>
-                  </div>
-                  <h4>O Guia Definitivo do Engenheiro de IA</h4>
-                  <p>Engenharia de IA no mundo real: agentes autônomos, RAG híbrido em 2 estágios, inferência local (ONNX/SLMs), guardrails e estudos de caso corporativos.</p>
-                  <a href="#contato" class="book-desc-card__cta" data-book-title="O Guia Definitivo do Engenheiro de IA">Quero ser avisado no lançamento <span aria-hidden="true">→</span></a>
-                </article>
-              </div>
-            </div>
-          </div>
+        <div class="faq__list">
+          <details>
+            <summary>Já tenho Datadog, Purview ou Databricks. Por que preciso disso?</summary>
+            <p>Eles monitoram servidores, treinam modelos ou inventariam tabelas. Nenhum segue o número do painel até a fórmula DAX e o pipeline de origem. Rebellion + Babadoc trabalham por cima do que você já tem — não substituem nada.</p>
+          </details>
+          <details>
+            <summary>Preciso ter IA para usar?</summary>
+            <p>Não. Linhagem, alertas e documentação funcionam sem nenhum modelo. Com a IA ligada, os agentes investigam sobre essa base e o humano aprova cada ação.</p>
+          </details>
+          <details>
+            <summary>Vocês acessam os dados da minha empresa?</summary>
+            <p>Não. Os coletores leem estrutura, código e histórico de execução, em modo somente leitura. A matriz técnica completa é compartilhada sob NDA.</p>
+          </details>
+          <details>
+            <summary>Minha stack é diferente. Funciona?</summary>
+            <p>Snowflake, BigQuery, dbt e Tableau entram como conectores sob medida.</p>
+          </details>
+          <details>
+            <summary>Quanto custa?</summary>
+            <p>Depende do tamanho do ambiente. O diagnóstico tem escopo e preço fechados, definidos numa conversa de 30 minutos.</p>
+          </details>
         </div>
       </div>
     </section>
 
-    <!-- ================= CONFIANÇA (faixa escura) ================= -->
-    <section class="band">
-      <div class="wrap">
-        <div class="head head--light">
-          <p class="eyebrow">Feito para o ambiente corporativo</p>
-          <h2>Roda na sua infraestrutura. Os metadados não saem de casa.</h2>
-        </div>
-        <div class="band__grid">
-          <div><b>No seu servidor</b><p>Contêineres Docker com PostgreSQL, na nuvem ou on-premises.</p></div>
-          <div><b>Identidade corporativa integrada</b><p>Autenticação corporativa para usuários e coletores. Nenhuma senha guardada em planilha.</p></div>
-          <div><b>Seu modelo de IA</b><p>Use o provedor que a empresa já aprovou, inclusive modelos no próprio Databricks.</p></div>
-          <div><b>Papéis e auditoria</b><p>Admin, Editor e Membro, com trilha de quem criou, alterou, aprovou e publicou.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= CTA / CONTATO ================= -->
+    <!-- 9. CONTATO -->
     <section class="cta" id="contato">
       <div class="wrap cta__inner">
         <div class="cta__header">
-          <span class="eyebrow">Contato &amp; Demonstração</span>
-          <h2>Veja as duas plataformas<br />— e a IA trabalhando sobre elas.</h2>
-          <p>Agende uma demonstração prática de 30 minutos num ambiente de dados fictício: linhagem, monitoramento, documentação e um chamado operacional resolvido do começo ao fim.</p>
+          <span class="eyebrow">Contato</span>
+          <h2>Vamos olhar o seu ambiente?</h2>
+          <p>30 minutos, sem compromisso: entendemos a sua stack e mostramos as plataformas num ambiente fictício.</p>
           <div class="cta__direct">
-            <span>Prefere e-mail direto?</span>
+            <span>Prefere e-mail?</span>
             <a class="btn btn--line btn--sm" href="mailto:eciosf@gmail.com?subject=Contato%20Rebellion%20%2B%20Babadoc">eciosf@gmail.com</a>
           </div>
         </div>
@@ -1056,43 +323,32 @@
           <form class="contact-form" id="contactForm" action="#contato" method="POST">
             <div class="form-row">
               <div class="form-field">
-                <label for="form-name">Nome completo <span class="req">*</span></label>
+                <label for="form-name">Nome <span class="req">*</span></label>
                 <input type="text" id="form-name" name="name" required placeholder="Seu nome" autocomplete="name" />
               </div>
               <div class="form-field">
-                <label for="form-email">E-mail de contato <span class="req">*</span></label>
-                <input type="email" id="form-email" name="email" required placeholder="seu.email@empresa.com" autocomplete="email" />
+                <label for="form-email">E-mail <span class="req">*</span></label>
+                <input type="email" id="form-email" name="email" required placeholder="voce@empresa.com" autocomplete="email" />
               </div>
             </div>
-
-            <div class="form-row">
-              <div class="form-field">
-                <label for="form-company">Empresa / Time</label>
-                <input type="text" id="form-company" name="company" placeholder="Ex.: Acme · time de Dados" />
-              </div>
-              <div class="form-field">
-                <label for="form-interest">Interesse principal</label>
-                <select id="form-interest" name="interest">
-                  <option value="Demo completa">Agendar Demonstração (30 min)</option>
-                  <option value="Rebellion - Linhagem e Diagnóstico">Rebellion (Linhagem &amp; Diagnóstico)</option>
-                  <option value="Babadoc - Documentação Viva">Babadoc (Catálogo &amp; Documentação)</option>
-                  <option value="Conectores personalizados">Conectores personalizados</option>
-                  <option value="Livros & Publicações (Pré-lançamento)">Livros &amp; Publicações (Avise-me no lançamento)</option>
-                  <option value="Outro">Outro assunto</option>
-                </select>
-              </div>
+            <div class="form-field">
+              <label for="form-interest">Interesse</label>
+              <select id="form-interest" name="interest">
+                <option value="Diagnóstico">Diagnóstico (serviço)</option>
+                <option value="Implantação">Implantação (produto)</option>
+                <option value="Workshop">Workshop</option>
+                <option value="Livros & Publicações (Pré-lançamento)">Livros (avise-me no lançamento)</option>
+                <option value="Outro">Outro assunto</option>
+              </select>
             </div>
-
             <div class="form-field">
               <label for="form-message">Mensagem <span class="req">*</span></label>
-              <textarea id="form-message" name="message" rows="3" required placeholder="Conte brevemente sobre o seu ambiente ou o que gostaria de ver na demonstração..."></textarea>
+              <textarea id="form-message" name="message" rows="3" required placeholder="Em uma frase: qual dor você quer resolver?"></textarea>
             </div>
-
             <button type="submit" class="btn btn--dark btn--submit" id="submitBtn">
-              <span>Enviar mensagem</span>
+              <span>Enviar</span>
               <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M2.5 8H13.5M13.5 8L9 3.5M13.5 8L9 12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </button>
-
             <div class="form-status" id="formStatus" role="alert" aria-live="polite"></div>
           </form>
         </div>
@@ -1107,19 +363,17 @@
         <span>Rebellion + Babadoc</span>
       </div>
       <nav class="footer__links" aria-label="Rodapé">
-        <a href="#stack">Stack atendida</a>
-        <a href="#observacao">Por que funciona</a>
-        <a href="#exemplo">Simulador</a>
-        <a href="#plataformas">Plataformas</a>
-        <a href="#caixa-preta">Por dentro da IA</a>
-        <a href="#comparativo">Comparativo</a>
-        <a href="#livros">Livros</a>
+        <a href="#demo">Demonstração</a>
+        <a href="#produtos">Produtos</a>
+        <a href="#contratar">Como contratar</a>
+        <a href="#sobre">Sobre</a>
+        <a href="livros.html">Livros</a>
         <a href="#contato">Contato</a>
       </nav>
       <div class="footer__portfolio" aria-label="Outros projetos do autor">
         <div class="footer__portfolio-head">
-          <span class="footer__portfolio-kicker">Outros projetos do autor · Portfólio</span>
-          <p class="footer__portfolio-sub">Fora da engenharia de dados, também desenvolvo projetos pedagógicos interativos e gratuitos para rodar direto no navegador.</p>
+          <span class="footer__portfolio-kicker">Outros projetos do autor</span>
+          <p class="footer__portfolio-sub">Apps educativos gratuitos que rodam direto no navegador.</p>
         </div>
         <div class="footer__portfolio-grid">
           <a class="footer-proj" href="https://esferreira.github.io/material-dourado-3d/" target="_blank" rel="noopener noreferrer">
@@ -1128,28 +382,23 @@
               <span class="footer-proj__badge">Matemática · 3D</span>
               <svg class="footer-proj__arrow" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </div>
-            <p class="footer-proj__desc">Simulador 3D interativo do Material Dourado (Montessori) em base 10 com 7 modos pedagógicos, 18 lições guiadas, prática infinita e lousa para sala de aula — gratuito, offline e multilíngue (PT/EN/ES).</p>
-            <span class="footer-proj__url">esferreira.github.io/material-dourado-3d</span>
+            <p class="footer-proj__desc">Material Dourado Montessori em 3D, com lições guiadas e lousa para sala de aula.</p>
           </a>
-
           <a class="footer-proj" href="https://esferreira.github.io/abc-divertido/" target="_blank" rel="noopener noreferrer">
             <div class="footer-proj__top">
               <strong class="footer-proj__title">ABC Divertido</strong>
               <span class="footer-proj__badge">Alfabetização · 3–5 anos</span>
               <svg class="footer-proj__arrow" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </div>
-            <p class="footer-proj__desc">Aplicativo de alfabetização lúdica infantil com narração em português, exploração do alfabeto A–Z, traçado guiado de letras, quiz, números 0–10, sílabas, palavras e álbum de figurinhas — sem anúncios.</p>
-            <span class="footer-proj__url">esferreira.github.io/abc-divertido</span>
+            <p class="footer-proj__desc">Alfabeto, traçado de letras e sílabas com narração em português — sem anúncios.</p>
           </a>
-
           <a class="footer-proj" href="https://esferreira.github.io/logicabook/" target="_blank" rel="noopener noreferrer">
             <div class="footer-proj__top">
               <strong class="footer-proj__title">LógicaLab</strong>
               <span class="footer-proj__badge">Circuitos · Computação</span>
               <svg class="footer-proj__arrow" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </div>
-            <p class="footer-proj__desc">Bancada interativa de circuitos digitais e fundamentos de computação com desafios práticos de portas lógicas (AND, OR, NOT, XOR, NAND, NOR), somador binário, memória e registradores — direto no navegador (PT/EN).</p>
-            <span class="footer-proj__url">esferreira.github.io/logicabook</span>
+            <p class="footer-proj__desc">Bancada de portas lógicas, somador binário e memória, com desafios práticos.</p>
           </a>
         </div>
       </div>

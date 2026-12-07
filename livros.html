@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Livros · Écio Soares Ferreira</title>
+  <meta name="description" content="Livros técnicos de Écio Soares Ferreira: observabilidade, documentação viva, engenharia de contexto, agentes de IA, PySpark e BI." />
+  <meta property="og:title" content="Livros · Écio Soares Ferreira" />
+  <meta property="og:description" content="Do número no painel até o pipeline de origem. Diagnóstico, implantação e workshops para times de dados em Azure, Databricks e Power BI." />
+  <meta property="og:image" content="https://esferreira.github.io/assets/rebellion-babadoc-logo.png" />
+  <meta name="theme-color" content="#f6f8fa" />
+  <link rel="icon" href="assets/rebellion-babadoc-logo.png" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/rebellion-babadoc-logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Microsoft Clarity -->
+  <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zfa1p1nax1");
+  </script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="nav" id="topo">
+    <div class="wrap nav__inner">
+      <a class="brand" href="index.html" aria-label="Rebellion + Babadoc, início">
+        <img class="brand__logo" src="assets/rebellion-babadoc-logo.png" alt="" width="32" height="32" />
+        <span>Rebellion <span class="brand__plus">+</span> Babadoc</span>
+      </a>
+      <nav class="nav__links" aria-label="Seções">
+        <a href="index.html#demo">Demonstração</a>
+        <a href="index.html#produtos">Produtos</a>
+        <a href="index.html#contratar">Como contratar</a>
+        <a href="index.html#sobre">Sobre</a>
+        <a href="livros.html" aria-current="page">Livros</a>
+        <a href="index.html#faq">Dúvidas</a>
+      </nav>
+      <a class="btn btn--dark btn--sm" href="index.html#contato" data-interest="Diagnóstico">Agendar diagnóstico</a>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="section section--first" id="livros">
+      <div class="wrap">
+        <div class="head">
+          <p class="eyebrow">Livros &amp; Publicações Técnicas · Écio Soares Ferreira</p>
+          <h2>Da trincheira de produção para o papel.</h2>
+          <p class="head__lead">Nove obras técnicas — 7 títulos já publicados (incluindo as 2ª edições de <b>Rebellion</b> e <b>Babadoc</b> e os novos livros <b>Engenharia de Contexto</b> e <b>LangGraph no Mundo Real</b>) e 2 próximos lançamentos — cobrindo Observabilidade Ativa, Governança Viva, Engenharia de Contexto, Agentes em Produção, Big Data, Data Warehouse e Ciência de Dados.</p>
+        </div>
+
+        <div class="books-showcase">
+          <!-- Grande Estante Lado a Lado -->
+          <div class="books-showcase__stage">
+            <div class="books-stage__bar">
+              <span class="books-stage__title">Biblioteca Técnica · 9 Títulos</span>
+              <div class="books-stage__legend">
+                <span><i class="dot-amazon" aria-hidden="true"></i>7 Obras Publicadas</span>
+                <span><i class="dot-soon" aria-hidden="true"></i>2 Próximos Lançamentos</span>
+              </div>
+            </div>
+
+            <div class="books-showcase__shelf" role="list" aria-label="Capas dos livros lado a lado">
+              <button type="button" class="shelf-book" role="listitem" data-book-target="book-1">
+                <div class="shelf-book__frame">
+                  <img src="assets/books/capa-rebellion-2ed.jpg" alt="Capa: Rebellion — Inteligência, Linhagem e Observabilidade (2ª Edição)" width="640" height="1024" loading="lazy" />
+                </div>
+                <span class="shelf-badge shelf-badge--amazon">2ª Ed. Publicada</span>
+                <span class="shelf-book__name">Rebellion · 2ª Ed.</span>
+              </button>
+
+              <button type="button" class="shelf-book" role="listitem" data-book-target="book-2">
+                <div class="shelf-book__frame">
+                  <img src="assets/books/capa-babadoc-2ed.jpg" alt="Capa: Babadoc — Documentação Viva para Dados (2ª Edição)" width="640" height="1024" loading="lazy" />
+                </div>
+                <span class="shelf-badge shelf-badge--amazon">2ª Ed. Publicada</span>
+                <span class="shelf-book__name">Babadoc · 2ª Ed.</span>
+              </button>
+
+              <button type="button" class="shelf-book" role="listitem" data-book-target="book-3">
+                <div class="shelf-book__frame">
+                  <img src="assets/books/capa-engenharia-de-contexto.jpg" alt="Capa: Engenharia de Contexto: Como ajudar a inteligência artificial a entender antes de responder" width="640" height="1024" loading="lazy" />
+                </div>
+                <span class="shelf-badge shelf-badge--amazon">Publicado</span>
+                <span class="shelf-book__name">Engenharia de Contexto</span>
+              </button>
+
+              <button type="button" class="shelf-book" role="listitem" data-book-target="book-4">
+                <div class="shelf-book__frame">
+                  <img src="assets/books/capa-langgraph-mundo-real.jpg" alt="Capa: LangGraph no Mundo Real" width="640" height="1024" loading="lazy" />
+                </div>
+                <span class="shelf-badge shelf-badge--amazon">Publicado</span>
+                <span class="shelf-book__name">LangGraph no Mundo Real</span>
+              </button>
+
+              <button type="button" class="shelf-book" role="listitem" data-book-target="book-5">
+                <div class="shelf-book__frame">
+                  <img src="assets/books/capa-aprendendo-pyspark.jpg" alt="Capa original: Aprendendo PySpark: Passo a Passo" width="1000" height="1499" loading="lazy" />
+                </div>
+                <span class="shelf-badge shelf-badge--amazon">Na Amazon</span>
+                <span class="shelf-book__name">Aprendendo PySpark</span>
+              </button>
+
+              <button type="button" class="shelf-book" role="listitem" data-book-target="book-6">
+                <div class="shelf-book__frame">
+                  <img src="assets/books/capa-bi-datawarehouse.jpg" alt="Capa original: Business Intelligence e Data Warehouse: Guia para Iniciantes" width="1000" height="1499" loading="lazy" />
+                </div>
+                <span class="shelf-badge shelf-badge--amazon">Na Amazon</span>
+                <span class="shelf-book__name">BI e Data Warehouse</span>
+              </button>
+
+              <button type="button" class="shelf-book" role="listitem" data-book-target="book-7">
+                <div class="shelf-book__frame">
+                  <img src="assets/books/capa-destroy-coding.jpg" alt="Capa original: Destroy Coding: Como usar a Inteligência Artificial para criar, inovar e dominar o futuro do trabalho" width="1000" height="1499" loading="lazy" />
+                </div>
+                <span class="shelf-badge shelf-badge--amazon">Na Amazon</span>
+                <span class="shelf-book__name">Destroy Coding</span>
+              </button>
+
+              <button type="button" class="shelf-book" role="listitem" data-book-target="book-8">
+                <div class="shelf-book__frame">
+                  <img src="assets/books/capa-ciencia-de-dados-2ed.jpg" alt="Capa: O B-A-BA da Ciência de Dados (2ª Edição)" width="640" height="1024" loading="lazy" />
+                </div>
+                <span class="shelf-badge shelf-badge--soon">Próximo Lançamento</span>
+                <span class="shelf-book__name">B-A-BA Ciência de Dados</span>
+              </button>
+
+              <button type="button" class="shelf-book" role="listitem" data-book-target="book-9">
+                <div class="shelf-book__frame">
+                  <img src="assets/books/capa-engenheiro-ia.jpg" alt="Capa: O Guia Definitivo do Engenheiro de IA" width="640" height="1024" loading="lazy" />
+                </div>
+                <span class="shelf-badge shelf-badge--soon">Próximo Lançamento</span>
+                <span class="shelf-book__name">Engenheiro de IA</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Descrições Estruturadas Abaixo das Capas -->
+          <div class="books-showcase__details">
+            <div class="books-group">
+              <div class="books-group__head">
+                <span class="books-group__pill books-group__pill--amazon">Publicados · Disponíveis na Amazon</span>
+                <h3>Obras Já Publicadas &amp; 2ª Edições (7)</h3>
+              </div>
+
+              <div class="books-desc-grid books-desc-grid--7">
+                <article class="book-desc-card" id="book-1">
+                  <div class="book-desc-card__top">
+                    <span class="book-desc-card__kicker">Observabilidade &amp; Linhagem</span>
+                    <span class="book-desc-card__tag book-desc-card__tag--amazon">2ª Edição Publicada</span>
+                  </div>
+                  <h4>Rebellion — Inteligência, Linhagem e Observabilidade (2ª Ed.)</h4>
+                  <p>Arquitetura de visibilidade e camada semântica viva: como um time de dados parou de descobrir os próprios erros pela boca do cliente — com ou sem IA.</p>
+                  <a href="https://www.amazon.com.br/s?k=Rebellion+Inteligencia+Linhagem+Observabilidade+Ecio+Soares+Ferreira" target="_blank" rel="noopener noreferrer" class="book-desc-card__cta book-desc-card__cta--amazon">Ver na Amazon <span aria-hidden="true">↗</span></a>
+                </article>
+
+                <article class="book-desc-card" id="book-2">
+                  <div class="book-desc-card__top">
+                    <span class="book-desc-card__kicker">Governança &amp; Engenharia</span>
+                    <span class="book-desc-card__tag book-desc-card__tag--amazon">2ª Edição Publicada</span>
+                  </div>
+                  <h4>Babadoc — Documentação Viva para Dados (2ª Ed.)</h4>
+                  <p>Arquitetura e cultura de conhecimento vivo: roteiros de 43 facetas, engenharia reversa de BI, Semantic Views (.yaml) e auditoria contínua de drift.</p>
+                  <a href="https://www.amazon.com.br/s?k=Babadoc+Documentacao+Viva+para+Dados+Ecio+Soares+Ferreira" target="_blank" rel="noopener noreferrer" class="book-desc-card__cta book-desc-card__cta--amazon">Ver na Amazon <span aria-hidden="true">↗</span></a>
+                </article>
+
+                <article class="book-desc-card" id="book-3">
+                  <div class="book-desc-card__top">
+                    <span class="book-desc-card__kicker">Contexto &amp; Conhecimento Vivo</span>
+                    <span class="book-desc-card__tag book-desc-card__tag--amazon">Publicado · 1ª Ed.</span>
+                  </div>
+                  <h4>Engenharia de Contexto</h4>
+                  <p>Como ajudar a inteligência artificial a entender antes de responder: por que dar acesso a tudo não gera entendimento e como organizar mapas, linhagem e memória viva no dia a dia.</p>
+                  <a href="https://www.amazon.com.br/s?k=Engenharia+de+Contexto+Ecio+Soares+Ferreira" target="_blank" rel="noopener noreferrer" class="book-desc-card__cta book-desc-card__cta--amazon">Ver na Amazon <span aria-hidden="true">↗</span></a>
+                </article>
+
+                <article class="book-desc-card" id="book-4">
+                  <div class="book-desc-card__top">
+                    <span class="book-desc-card__kicker">Orquestração de Agentes</span>
+                    <span class="book-desc-card__tag book-desc-card__tag--amazon">Publicado · Ed. 2026</span>
+                  </div>
+                  <h4>LangGraph no Mundo Real</h4>
+                  <p>Guia prático de arquitetura: como tirar agentes de IA do Jupyter e colocá-los em produção com Python, FastAPI, checkpoints, bancos de dados, WhatsApp e portais web.</p>
+                  <div class="book-desc-card__links">
+                    <a href="https://www.amazon.com.br/s?k=LangGraph+no+Mundo+Real+Ecio+Soares+Ferreira" target="_blank" rel="noopener noreferrer" class="book-desc-card__cta book-desc-card__cta--amazon">Ver na Amazon <span aria-hidden="true">↗</span></a>
+                    <a href="https://github.com/esferreira/langgraph_ebook" target="_blank" rel="noopener noreferrer" class="book-desc-card__sublink">Código no GitHub <span aria-hidden="true">↗</span></a>
+                  </div>
+                </article>
+
+                <article class="book-desc-card" id="book-5">
+                  <div class="book-desc-card__top">
+                    <span class="book-desc-card__kicker">Big Data &amp; Apache Spark 3.5 · 424 págs.</span>
+                    <span class="book-desc-card__tag book-desc-card__tag--amazon">ISBN 979-8873673964</span>
+                  </div>
+                  <h4>Aprendendo PySpark: Passo a Passo</h4>
+                  <p>Guia prático e visual para dominar processamento distribuído com Python e Apache Spark: RDDs, DataFrames, Spark SQL, joins avançados, streaming e otimização.</p>
+                  <a href="https://www.amazon.com.br/dp/B0CRH9SJ6L" target="_blank" rel="noopener noreferrer" class="book-desc-card__cta book-desc-card__cta--amazon">Comprar na Amazon <span aria-hidden="true">↗</span></a>
+                </article>
+
+                <article class="book-desc-card" id="book-6">
+                  <div class="book-desc-card__top">
+                    <span class="book-desc-card__kicker">Analytics &amp; Modelagem · 174 págs.</span>
+                    <span class="book-desc-card__tag book-desc-card__tag--amazon">ISBN 979-8387019845</span>
+                  </div>
+                  <h4>Business Intelligence e Data Warehouse: Guia para Iniciantes</h4>
+                  <p>Fundamentos completos de Business Intelligence e arquitetura de Data Warehouse: processos de ETL, modelagem dimensional (Star Schema), OLAP e entrega analítica.</p>
+                  <a href="https://www.amazon.com.br/dp/B0C47LSGB4" target="_blank" rel="noopener noreferrer" class="book-desc-card__cta book-desc-card__cta--amazon">Comprar na Amazon <span aria-hidden="true">↗</span></a>
+                </article>
+
+                <article class="book-desc-card" id="book-7">
+                  <div class="book-desc-card__top">
+                    <span class="book-desc-card__kicker">Engenharia Assistida por IA · 2025</span>
+                    <span class="book-desc-card__tag book-desc-card__tag--amazon">ISBN 979-8290774381</span>
+                  </div>
+                  <h4>Destroy Coding: IA para Criar, Inovar e Dominar o Futuro do Trabalho</h4>
+                  <p>Método direto (Create | Command | Deploy) para usar Inteligência Artificial na prática, acelerar o desenvolvimento de software e entregar resultados reais em produção.</p>
+                  <a href="https://www.amazon.com.br/dp/B0FGNM9TX3" target="_blank" rel="noopener noreferrer" class="book-desc-card__cta book-desc-card__cta--amazon">Comprar na Amazon <span aria-hidden="true">↗</span></a>
+                </article>
+              </div>
+            </div>
+
+            <div class="books-group">
+              <div class="books-group__head">
+                <span class="books-group__pill books-group__pill--soon">Próximos Lançamentos · 2026</span>
+                <h3>Próximas Publicações (2)</h3>
+              </div>
+
+              <div class="books-desc-grid books-desc-grid--2">
+                <article class="book-desc-card" id="book-8">
+                  <div class="book-desc-card__top">
+                    <span class="book-desc-card__kicker">Estatística, Python &amp; Modelos</span>
+                    <span class="book-desc-card__tag book-desc-card__tag--soon">Próximo Lançamento · 2ª Ed.</span>
+                  </div>
+                  <h4>O B-A-BA da Ciência de Dados</h4>
+                  <p>Da intuição estatística e análise exploratória até modelos em produção: como entender dados, validar hipóteses e interpretar IA no mundo real.</p>
+                  <a href="index.html?livro=O%20B-A-BA%20da%20Ci%C3%AAncia%20de%20Dados%20%282%C2%AA%20Edi%C3%A7%C3%A3o%29#contato" class="book-desc-card__cta">Quero ser avisado no lançamento <span aria-hidden="true">→</span></a>
+                </article>
+
+                <article class="book-desc-card" id="book-9">
+                  <div class="book-desc-card__top">
+                    <span class="book-desc-card__kicker">Sistemas de IA em Produção</span>
+                    <span class="book-desc-card__tag book-desc-card__tag--soon">Próximo Lançamento · 2026</span>
+                  </div>
+                  <h4>O Guia Definitivo do Engenheiro de IA</h4>
+                  <p>Engenharia de IA no mundo real: agentes autônomos, RAG híbrido em 2 estágios, inferência local (ONNX/SLMs), guardrails e estudos de caso corporativos.</p>
+                  <a href="index.html?livro=O%20Guia%20Definitivo%20do%20Engenheiro%20de%20IA#contato" class="book-desc-card__cta">Quero ser avisado no lançamento <span aria-hidden="true">→</span></a>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <div class="footer__brand">
+        <img class="brand__logo brand__logo--sm" src="assets/rebellion-babadoc-logo.png" alt="" width="28" height="28" />
+        <span>Rebellion + Babadoc</span>
+      </div>
+      <nav class="footer__links" aria-label="Rodapé">
+        <a href="index.html#demo">Demonstração</a>
+        <a href="index.html#produtos">Produtos</a>
+        <a href="index.html#contratar">Como contratar</a>
+        <a href="index.html#sobre">Sobre</a>
+        <a href="livros.html" aria-current="page">Livros</a>
+        <a href="index.html#contato">Contato</a>
+      </nav>
+      <div class="footer__portfolio" aria-label="Outros projetos do autor">
+        <div class="footer__portfolio-head">
+          <span class="footer__portfolio-kicker">Outros projetos do autor</span>
+          <p class="footer__portfolio-sub">Apps educativos gratuitos que rodam direto no navegador.</p>
+        </div>
+        <div class="footer__portfolio-grid">
+          <a class="footer-proj" href="https://esferreira.github.io/material-dourado-3d/" target="_blank" rel="noopener noreferrer">
+            <div class="footer-proj__top">
+              <strong class="footer-proj__title">Material Dourado 3D</strong>
+              <span class="footer-proj__badge">Matemática · 3D</span>
+              <svg class="footer-proj__arrow" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <p class="footer-proj__desc">Material Dourado Montessori em 3D, com lições guiadas e lousa para sala de aula.</p>
+          </a>
+          <a class="footer-proj" href="https://esferreira.github.io/abc-divertido/" target="_blank" rel="noopener noreferrer">
+            <div class="footer-proj__top">
+              <strong class="footer-proj__title">ABC Divertido</strong>
+              <span class="footer-proj__badge">Alfabetização · 3–5 anos</span>
+              <svg class="footer-proj__arrow" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <p class="footer-proj__desc">Alfabeto, traçado de letras e sílabas com narração em português — sem anúncios.</p>
+          </a>
+          <a class="footer-proj" href="https://esferreira.github.io/logicabook/" target="_blank" rel="noopener noreferrer">
+            <div class="footer-proj__top">
+              <strong class="footer-proj__title">LógicaLab</strong>
+              <span class="footer-proj__badge">Circuitos · Computação</span>
+              <svg class="footer-proj__arrow" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <p class="footer-proj__desc">Bancada de portas lógicas, somador binário e memória, com desafios práticos.</p>
+          </a>
+        </div>
+      </div>
+      <p class="footer__note">Exemplos com dados fictícios. Os nomes de produtos citados pertencem aos seus donos.</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
