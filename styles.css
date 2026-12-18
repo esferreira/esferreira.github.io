@@ -2069,6 +2069,18 @@ h3 { font-size: 1.12rem; font-weight: 600; letter-spacing: -.015em; }
   max-width: 860px;
   margin-bottom: 0;
 }
+.manifesto__art {
+  border: 1px solid var(--line);
+  border-radius: var(--r-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  background: #f7f4ec;
+}
+.manifesto__art img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
 .manifesto__prose {
   display: grid;
   grid-template-columns: 1fr 1fr;
