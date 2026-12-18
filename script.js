@@ -9,7 +9,7 @@
   if (reduced || !("IntersectionObserver" in window)) return;
 
   const targets = document.querySelectorAll(
-    ".compare-card, .blackbox, .product, .cases li, .offer, .band__grid div, .covers li, .faq__list details"
+    ".compare-card, .blackbox, .product, .cases li, .offer, .band__grid div, .covers li, .faq__list details, .manifesto__card, .manifesto__quote"
   );
   targets.forEach((el) => el.classList.add("reveal"));
   const io = new IntersectionObserver((entries) => {

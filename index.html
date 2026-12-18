@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Rebellion + Babadoc</title>
-  <meta name="description" content="Causa raiz de dados em 90 segundos, não em 4 horas. Linhagem, alertas e documentação viva para times de dados em Azure, Databricks e Power BI." />
-  <meta property="og:title" content="Rebellion + Babadoc — causa raiz de dados em 90 segundos" />
-  <meta property="og:description" content="Do número no painel até o pipeline de origem. Diagnóstico, implantação e workshops para times de dados em Azure, Databricks e Power BI." />
+  <title>Bem-vindos à Rebelião — Rebellion + Babadoc</title>
+  <meta name="description" content="Bem-vindos à Rebelião. Engenharia de Contexto para Dados e IA: causa raiz em 90 segundos, linhagem ponta a ponta e memória viva em Azure, Databricks e Power BI." />
+  <meta property="og:title" content="Bem-vindos à Rebelião — Rebellion + Babadoc" />
+  <meta property="og:description" content="A regra de negócio não mora na cabeça de ninguém. Rebellion + Babadoc: o mapa e a memória da sua arquitetura de dados, prontos hoje." />
   <meta property="og:image" content="https://esferreira.github.io/assets/rebellion-babadoc-logo.png" />
   <meta name="theme-color" content="#f6f8fa" />
   <link rel="icon" href="assets/rebellion-babadoc-logo.png" type="image/png" />
@@ -34,6 +34,7 @@
         <span>Rebellion <span class="brand__plus">+</span> Babadoc</span>
       </a>
       <nav class="nav__links" aria-label="Seções">
+        <a href="#manifesto">Manifesto</a>
         <a href="#demo">Demonstração</a>
         <a href="#produtos">Produtos</a>
         <a href="#contratar">Como contratar</a>
@@ -46,17 +47,19 @@
 
   <main id="conteudo">
 
-    <!-- 1. HERO: o que é, para quem, próximo passo -->
+    <!-- 1. HERO: abertura + manifesto -->
     <section class="hero">
       <div class="wrap hero__copy">
-        <p class="kicker"><span class="kicker__dot"></span>Para times de dados em Azure, Databricks e Power BI</p>
-        <h1>Causa raiz de dados em <em>90&nbsp;segundos</em>, não em 4&nbsp;horas.</h1>
+        <p class="kicker"><span class="kicker__dot"></span>Engenharia de Contexto para Dados &amp; IA</p>
+        <h1>Bem-vindos à <em class="hero__rebel">Rebelião</em>.</h1>
+        <p class="hero__sub">Causa raiz de dados em <em>90&nbsp;segundos</em>, não em 4&nbsp;horas.</p>
         <p class="hero__lead">
-          O Rebellion segue o número do painel até o pipeline de origem. O Babadoc guarda as regras que só o seu time conhece.
-          A IA investiga — <strong>o engenheiro decide</strong>.
+          O <strong>Rebellion</strong> atravessa sua arquitetura do painel ao pipeline de origem. O <strong>Babadoc</strong> transforma código, fórmulas e incidentes em memória viva.
+          A IA para de chutar — <strong>o engenheiro decide com prova</strong>.
         </p>
         <div class="hero__cta">
           <a class="btn btn--dark" href="#contato" data-interest="Diagnóstico">Agendar diagnóstico</a>
+          <a class="btn btn--line" href="#manifesto">Ler o manifesto</a>
           <a class="btn btn--line" href="#demo">Ver demonstração (41s) <span aria-hidden="true">→</span></a>
         </div>
         <ul class="logos" aria-label="Funciona sobre">
@@ -64,6 +67,58 @@
           <li>Databricks</li><li>Data Factory</li><li>Synapse</li><li>Airflow</li>
           <li>Power BI</li><li>Analysis Services</li><li>ServiceNow</li><li>GitHub · Azure DevOps</li>
         </ul>
+      </div>
+    </section>
+
+    <!-- 1.5 MANIFESTO: o que é o Rebellion + Babadoc -->
+    <section class="section manifesto" id="manifesto">
+      <div class="wrap manifesto__wrap">
+        <div class="head manifesto__head">
+          <p class="eyebrow">Manifesto · Rebellion + Babadoc</p>
+          <h2>A regra de negócio não mora na cabeça de ninguém. Ela está enterrada onde nenhum vendor consegue chegar.</h2>
+        </div>
+
+        <div class="manifesto__prose">
+          <p>
+            Por décadas, a engenharia de dados focou em armazenar, mover e processar volume. Quando a IA chegou, o mercado descobriu que dado sem contexto só faz o modelo errar mais rápido — e inventou a desculpa pronta de que <em>“a regra está na cabeça de alguém”</em>. Isso é mito. Se virou métrica, KPI, gráfico ou dashboard, a regra está escrita em algum lugar: perdida entre DAX, SQL, PySpark, cubos, pipelines, chamados e repositórios.
+          </p>
+          <p>
+            O problema nunca foi falta de regra; é que <strong>cada vendor só enxerga o próprio quintal</strong>. O catálogo do lakehouse não lê o cubo de BI; o BI ignora o orquestrador; o orquestrador não conversa com o Git nem com o histórico de incidentes. Nenhum fornecedor tem incentivo para construir inteligência real através do cercado do concorrente. O <strong>Rebellion + Babadoc</strong> nasce contra esse bloqueio.
+          </p>
+        </div>
+
+        <ol class="manifesto__pillars" aria-label="Princípios do Manifesto Rebellion + Babadoc">
+          <li class="manifesto__card">
+            <span class="manifesto__num">01</span>
+            <h3>Fim do feudo de vendors</h3>
+            <p>Inteligência de dados precisa ser agnóstica. Conectar Databricks, Data Factory, Synapse, Airflow, Power BI, Analysis Services, ServiceNow, GitHub e Azure DevOps em um único grafo ponta a ponta.</p>
+          </li>
+          <li class="manifesto__card">
+            <span class="manifesto__num manifesto__num--gold">02</span>
+            <h3>O mapa e a memória juntos</h3>
+            <p>O <strong>Rebellion</strong> é o mapa vivo (linhagem, dependências, histórico de execução, alertas de “verde falso” e confiança explícita). O <strong>Babadoc</strong> é a memória (regras, fórmulas, runbooks e casos reais versionados e verificáveis).</p>
+          </li>
+          <li class="manifesto__card">
+            <span class="manifesto__num">03</span>
+            <h3>Evidência antes da opinião</h3>
+            <p>Agente de IA não pode chutar. Antes de apontar causa raiz, confronta origem e destino nos dados reais, separa o que foi provado do que é lacuna e entrega diagnóstico auditável.</p>
+          </li>
+          <li class="manifesto__card">
+            <span class="manifesto__num manifesto__num--gold">04</span>
+            <h3>Autonomia com o humano no comando</h3>
+            <p>A IA investiga, lê o código, cruza a linhagem e prepara o plano. O engenheiro revisa, decide e aprova. Nenhuma ação às cegas em produção.</p>
+          </li>
+          <li class="manifesto__card">
+            <span class="manifesto__num">05</span>
+            <h3>Pronto hoje, não no próximo keynote</h3>
+            <p>Enquanto o mercado promete ontologias fechadas para daqui a alguns anos, a Rebelião opera hoje, na sua infraestrutura, mantendo seus dados dentro de casa.</p>
+          </li>
+        </ol>
+
+        <figure class="manifesto__quote">
+          <blockquote>“A próxima geração da arquitetura de dados não vai nascer dentro do cercado de um único fornecedor. Ela começa no momento em que o seu time assume o controle do próprio contexto.”</blockquote>
+          <figcaption><b>Rebellion + Babadoc</b> — O mapa e a memória da engenharia de dados. Pronto hoje.</figcaption>
+        </figure>
       </div>
     </section>
 
@@ -363,6 +418,7 @@
         <span>Rebellion + Babadoc</span>
       </div>
       <nav class="footer__links" aria-label="Rodapé">
+        <a href="#manifesto">Manifesto</a>
         <a href="#demo">Demonstração</a>
         <a href="#produtos">Produtos</a>
         <a href="#contratar">Como contratar</a>
